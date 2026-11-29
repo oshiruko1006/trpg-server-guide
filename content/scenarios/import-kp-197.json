@@ -1,12 +1,37 @@
 {
   "title": "補習",
+  "reading": "おぎないならう",
+  "trailer_batch": [
+    "/assets/images/%E8%A3%9C%E7%BF%92_1.png",
+    "/assets/images/%E8%A3%9C%E7%BF%92_2.png",
+    "/assets/images/%E8%A3%9C%E7%BF%92_3.png",
+    "/assets/images/%E8%A3%9C%E7%BF%92_4.png"
+  ],
+  "system": "CoC6版",
+  "age_rating": "全年齢",
+  "setting": "現代日本",
+  "character_policy": "新規限定",
   "players": "タイマン",
-  "published": true,
+  "duration": "短編",
+  "duration_display": "5時間",
   "preparation_status": "準備完了",
   "kp_experienced": true,
-  "system": "CoC6版",
-  "reading": "おぎないならう",
-  "duration": "短編",
-  "age_rating": "全年齢",
-  "character_policy": "新規限定"
+  "scenario_type": "クローズド",
+  "loss_rate": "不明",
+  "recommended_skills": "心理学、高POW",
+  "tags": [
+    "描写多め",
+    "RP中心",
+    "シリアス",
+    "選択重視"
+  ],
+  "overview": "とある生徒が、夜の学校に忍び込んだことが発覚した。\n品行方正、成績優秀。物静かで落ち着いた、問題行動とは無縁の生徒が、なぜ。\n\nしかし、生徒はいくら事情を聞いても答えないどころか、しきりにこう言うのだ。\n\n「先生を呼んでください。他の人には、話しません」\n\n外聞に配慮し事情を把握するべく用意された舞台は、補習授業。\n伽藍洞の教室で、あなたと生徒が二人。\n\n\n起立、\n礼、\n着席。\n\n\nでは、補習を始めます。",
+  "handouts": [
+    {
+      "title": "PC条件",
+      "body": "職業：高校教師\n\n- 担当教科は問わないが、担任を持てる教科にすること。（例：養護教諭は担任を持てないため×）\n- 片腕が義手のPCにすること。\n- 新規推奨だが、KP・PL相互の同意があれば継続やコンバート可能。\n- 通過確定後、より詳細なHOが開示される。"
+    }
+  ],
+  "cautions": "- 神話生物及び呪文等の独自解釈を多大に含みます。\n- RPによる対話中心のシナリオです。ダイスによる進行では埒が明かない場合があります。\n- PC、及びKPCにPLの意図しない設定が付与される場合があります。\n- 事前の地雷チェックを推奨します。",
+  "published": true
 }
