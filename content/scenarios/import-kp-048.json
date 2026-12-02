@@ -1,15 +1,42 @@
 {
   "title": "たたら",
-  "players": "2PL",
-  "published": true,
-  "preparation_status": "準備完了",
-  "kp_experienced": true,
-  "system": "CoC6版",
   "reading": "たたら",
+  "trailers": [
+    [
+      "/assets/images/トレーラー画像横長.jpg"
+    ]
+  ],
+  "system": "CoC6版",
+  "age_rating": "全年齢",
+  "setting": "現代日本",
+  "character_policy": "どちらも可",
+  "pvp": null,
+  "players": "2PL",
+  "players_display": "",
   "kpc_allowed": true,
   "duration": "短編",
   "duration_display": "3時間～",
-  "age_rating": "全年齢",
-  "character_policy": "どちらも可",
-  "pvp": "なし"
+  "preparation_status": "準備完了",
+  "kp_experienced": true,
+  "scenario_type": "クローズド",
+  "loss_rate": "中",
+  "recommended_skills": "三大探索技能、STR・DEX・CONが10以上\n{{small:※低SAN値非推奨}}",
+  "tags": [
+    "探索中心",
+    "ホラー",
+    "クラシック"
+  ],
+  "overview": "\"────「それ」を見たら、\"",
+  "summary": "PCは、夜に知り合いと会うために待ち合わせをしている。\nなんでもない夜だ。夜空は雲ひとつなく、下弦の月が実に美しい。\n集合場所の関係で、目的地へはバスに乗って向かわなければならない。",
+  "extra_sections": [
+    {
+      "heading": "こんな人におすすめ！",
+      "body": "- 洒落怖や都市伝説が好き！\n- よく分からないものに追われたい！\n- ギリギリの状態を味わいたい！"
+    },
+    {
+      "heading": "オマージュ作品一覧",
+      "body": "当シナリオには一部シーンにおいて下記の作品に影響を受けおり、オマージュが含まれます。\nあくまで二次創作であり、関係者様とは一切関係ございません。\n作品を知らずとも問題はなく、知っていても楽しめる作品を目指しております。\n\n- 映画「来る」\n- 洒落にならないほど怖い話「八尺様」「リゾートバイト」"
+    }
+  ],
+  "published": true
 }
