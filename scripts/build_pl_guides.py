@@ -3,7 +3,8 @@ import json, re
 
 ID = re.compile(r"[A-Za-z0-9_-]{22}")
 IV = re.compile(r"[A-Za-z0-9_-]{16}")
-CIPHER = re.compile(r"[A-Za-z0-9_-]{22,4200000}")
+MAX_CIPHER_CHARS = 20 * 1024 * 1024  # Matches pl-guide-crypto.js; below Pages 25 MiB asset limit.
+CIPHER = re.compile(r"[A-Za-z0-9_-]{22,20971520}")
 PAGE = """<!doctype html>
 <html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -15,7 +16,7 @@ PAGE = """<!doctype html>
 <link rel="stylesheet" href="/assets/css/pl-guide.css?v=theme-1">
 <link rel="stylesheet" href="/assets/css/theme.css?v=2"></head><body data-page="pl-guide"><main id="content"><p>読み込み中…</p></main>
 <footer>聖バニラ教会</footer>
-<script src="/assets/js/pl-guide-crypto.js" defer></script>
+<script src="/assets/js/pl-guide-crypto.js?v=2" defer></script>
 <script src="/assets/js/pl-guide-layout.js?v=2" defer></script>
 <script src="/assets/js/pl-guide.js?v=7" defer></script>
 <script src="/assets/js/site.js?v=private-images-1" defer></script>

@@ -6,6 +6,10 @@
   const h=R.createElement, origin='https://trpg-server-guide.pages.dev';
   const blank=()=>L.normalize({v:1,scenario:'',title:'',subtitle:'参加PL向け事前案内',quote:{trailer:true,info:true,skills:true,overview:false,story:false,ho:false},tabs:[{id:'tab-'+C.random(12),title:'シナリオ情報',blocks:[]}],files:[]});
   const normalizeDraft=d=>L.normalize(d);
+  const fileBytes=files=>(files||[]).reduce((n,f)=>n+Number(f.size||0),0);
+  const toMB=bytes=>(bytes/1048576).toFixed(2);
+  const limitText='添付は1ファイル5MB、合計10MBまでです。';
+  const withinLimit=(old,files)=>!files.some(f=>f.size>C.MAX_FILE_BYTES)&&fileBytes(old)+fileBytes(files)<=C.MAX_ATTACH_BYTES;
   const searchText=v=>String(v||'').normalize('NFKC').toLocaleLowerCase('ja').replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt(0)-0x60)).replace(/\s+/g,'');
   const store=(id,key)=>{try{localStorage.setItem('vanilla.pl.key.'+id,key);return true;}catch(_){return false;}};
   const recall=id=>{try{return localStorage.getItem('vanilla.pl.key.'+id)||'';}catch(_){return '';}};
@@ -44,8 +48,7 @@
     copy=async()=>{try{await navigator.clipboard.writeText(this.url());this.status('共有URLをコピーしました。保存・デプロイ後に使えます。');}catch(_){this.status('URLを選択してコピーしてください。');}};
     addFiles=async(e)=>{
       const files=Array.from(e.target.files||[]);e.target.value='';if(!this.draft||!files.length||this.reading)return;
-      const old=this.draft.files||[],total=old.reduce((n,f)=>n+f.size,0)+files.reduce((n,f)=>n+f.size,0);
-      if(files.some(f=>f.size>1048576)||total>2097152){this.status('添付は1ファイル1MB、合計2MBまでです。');return;}
+      if(!withinLimit(this.draft.files,files)){this.status(limitText);return;}
       this.reading=true;this.update({busy:true});
       try{const added=await Promise.all(files.map(async f=>({name:f.name,size:f.size,tab_id:this.activeTab().id,block_id:'',data:C.b64(new Uint8Array(await f.arrayBuffer()))})));if(this.dead)return;this.change('files',[...(this.draft.files||[]),...added]);}
       catch(_){this.status('添付ファイルを読み込めませんでした。');}
@@ -53,9 +56,8 @@
     };
     insertPrivateImages=async(blockId,files,selection)=>{
       if(this.dead||!this.draft||this.reading||!files.length)return;
-      const total=this.draft.files.reduce((n,f)=>n+Number(f.size||0),0)+files.reduce((n,f)=>n+f.size,0);
       const fail=message=>{this.status(message);window.alert(message);};
-      if(files.some(f=>f.size>1048576)||total>2097152){fail('添付は1ファイル1MB、合計2MBまでです。');return;}
+      if(!withinLimit(this.draft.files,files)){fail(limitText);return;}
       this.reading=true;this.update({busy:true});
       try{
         const added=await Promise.all(files.map(async f=>{
@@ -125,7 +127,8 @@
     renderFiles(){
       const d=this.draft;
       const locations=d.tabs.flatMap(t=>[{value:t.id+'|',label:(t.title||'名称未設定')+' ／ 配布資料'},...t.blocks.map(b=>({value:t.id+'|'+b.id,label:(t.title||'名称未設定')+' ／ '+(b.heading||'新しいブロック')}))]);
-      return h('div',{className:'pl-admin-field'},h('strong',null,'添付ファイル（暗号化・1件1MB / 合計2MB）'),
+      return h('div',{className:'pl-admin-field'},h('strong',null,'添付ファイル（暗号化・1件5MB / 合計10MB）'),
+        h('p',{className:'pl-admin-status'},'使用容量：'+toMB(fileBytes(d.files))+' / 10MB（残り '+toMB(Math.max(0,C.MAX_ATTACH_BYTES-fileBytes(d.files)))+'MB）'),
         h('p',null,'追加後、表示するタブや情報ブロックを選べます。本文に挿入した画像もここで管理できます。挿入記号を消すと末尾の添付画像になります。'),
         h('input',{type:'file',multiple:true,onChange:this.addFiles,disabled:this.state.busy||this.reading}),
         ...d.files.map((f,i)=>h('div',{key:i,className:'pl-admin-block'},
