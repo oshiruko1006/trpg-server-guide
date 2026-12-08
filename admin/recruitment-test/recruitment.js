@@ -17,12 +17,11 @@ class Share extends R.Component{
 const presets={
  people:['1人','2人','3人','4人','5人','6人','若干名','KP 1名','PL 1名','PL 2名','KP・PL 各1名'],
  schedule:['日程すり合わせ','日程固定','要相談','未定','平日夜','土日祝','長期日程'],
- deadline:['集まり次第締切','期限なし','要相談'],
  format:['ボイスセッション','テキストセッション','半テキストセッション','要相談'],
  system:['CoC6版','CoC7版','エモクロアTRPG','マーダーミステリー','その他TRPG'],
  duration:['1時間','2時間','3時間','4時間','5時間','6時間','7時間','8時間','10時間','12時間','短編','中編','長編','超長編','要相談']
 };
-const dateKind=k=>k==='schedule'||k==='deadline';
+const dateKind=k=>k==='schedule';
 function dateValue(v){
  const m=String(v||'').match(/^(\d{4})[-年](\d{1,2})[-月](\d{1,2})日?$/);
  if(!m)return '';
@@ -55,6 +54,20 @@ class Choice extends R.Component{
   );
  }
 }
+class Deadline extends R.Component{
+ render(){
+  const p=this.props,v=String(p.value||''),iso=dateValue(v);
+  return h('div',{className:'pl-admin recruitment-date-control'},
+   h('div',{className:'recruitment-date-row'},
+    h('div',{className:'recruitment-date-input'},
+     h('input',{id:p.forID,type:'date',value:iso,'aria-label':'募集締切の日付',onChange:e=>p.onChange(formatDate(e.target.value))}),
+     !iso?h('span',{className:'recruitment-date-placeholder','aria-hidden':true},'日付を選択'):null),
+    v?h('button',{type:'button',onClick:()=>p.onChange(''),'aria-label':'募集締切をクリア'},'クリア'):null),
+   v&&!iso?h('p',{className:'pl-admin-status'},'以前の設定：'+v+'（日付を選択するかクリアできます）'):null
+  );
+ }
+}
+window.CMS.registerWidget('recruitment_date',Deadline);
 window.CMS.registerWidget('recruitment_choice',Choice);
 
 window.CMS.registerWidget('recruitment_scenario',Scenario);

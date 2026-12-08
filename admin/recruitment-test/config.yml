@@ -26,7 +26,7 @@ collections:
   - {label: 募集状況, name: status, widget: select, options: [募集前, 募集中, 募集締切, 立卓済, 中止], default: 募集中}
   - {label: 募集人数, name: people, widget: recruitment_choice, choice_kind: people, required: false}
   - {label: 開催時期・日程, name: schedule, widget: recruitment_choice, choice_kind: schedule, required: false}
-  - {label: 募集締切, name: deadline, widget: recruitment_choice, choice_kind: deadline, required: false}
+  - {label: 募集締切, name: deadline, widget: recruitment_date, required: false, hint: 未入力でも公開できます。}
   - {label: セッション形式, name: format, widget: recruitment_choice, choice_kind: format, required: false}
   - {label: システム（空欄なら引用）, name: system, widget: recruitment_choice, choice_kind: system, required: false}
   - {label: 所要時間（空欄なら引用）, name: duration, widget: recruitment_choice, choice_kind: duration, required: false}
