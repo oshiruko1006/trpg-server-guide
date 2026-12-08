@@ -37,13 +37,14 @@ collections:
   - {label: 募集条件, name: requirements, widget: vanilla_markdown, required: false}
   - {label: 注意事項, name: notes, widget: vanilla_markdown, required: false}
   - {label: 応募方法, name: application, widget: vanilla_markdown, required: false}
-  - label: 自由追加タブ
+  - label: 自由追加ブロック
+    hint: 募集概要の末尾に表示されます。別タブにはなりません。
     name: tabs
     widget: list
     required: false
     summary: '{{fields.title}}'
     fields:
-    - {label: タブ名, name: title, widget: string}
+    - {label: 管理用グループ名, name: title, widget: string, required: false}
     - label: 情報ブロック
       name: blocks
       widget: list
