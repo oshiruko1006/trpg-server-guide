@@ -203,7 +203,7 @@
       if(this.imageControlID)this.props.onRemoveMediaControl?.(this.imageControlID);
     }
     canInsertImage() {
-      return typeof this.props.onInsertPrivateImage==='function' || (this.props.collection?.get?.('name')==='scenarios' && typeof this.props.onOpenMediaLibrary==='function' && typeof this.props.onRemoveInsertedMedia==='function');
+      return typeof this.props.onInsertPrivateImage==='function' || (['scenarios','recruitment'].includes(this.props.collection?.get?.('name')) && typeof this.props.onOpenMediaLibrary==='function' && typeof this.props.onRemoveInsertedMedia==='function');
     }
     chooseImage() {
       if(!this.canInsertImage())return;

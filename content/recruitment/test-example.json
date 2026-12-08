@@ -1,0 +1,28 @@
+{
+  "title": "卓募集テスト（架空の募集）",
+  "role": "KP募集",
+  "status": "募集中",
+  "people": "KP 1名",
+  "schedule": "日程すり合わせ",
+  "format": "ボイスセッション",
+  "system": "CoC6版",
+  "duration": "約8時間",
+  "trailer_mode": "none",
+  "intro": "こちらは動作確認用の募集です。実際の応募は受け付けていません。",
+  "requirements": "- **初心者歓迎**\n- 日程は要相談",
+  "application": "テスト用ページです。",
+  "tabs": [
+    {
+      "title": "補足",
+      "blocks": [
+        {
+          "heading": "自由追加ブロック",
+          "heading_en": "NOTES",
+          "body": ":::mint\n装飾・折りたたみのテスト\n:::",
+          "always_open": false
+        }
+      ]
+    }
+  ],
+  "published": true
+}

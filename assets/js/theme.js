@@ -30,7 +30,7 @@
   function mount(){
     const header=document.querySelector('body > header');
     let host=header;
-    if(!host&&document.body.dataset.page==='pl-guide'){
+    if(!host&&['pl-guide','recruitment'].includes(document.body.dataset.page)){
       host=document.createElement('div');host.className='pl-theme-bar';
       document.body.insertBefore(host,document.body.firstChild);
     }

@@ -90,3 +90,6 @@ print(f'Built {out}; published scenarios: {len(items)}; hidden scenarios exclude
 
 from build_pl_guides import build_pl_guides
 build_pl_guides(root, out)
+
+from build_recruitment import build_recruitment
+build_recruitment(root, out, items)
