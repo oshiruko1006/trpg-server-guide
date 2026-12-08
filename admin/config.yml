@@ -553,7 +553,4 @@ collections:
         widget: list
         required: false
         field: {label: 画像, name: image, widget: image}
-  - {label: SNSカードタイトル（空欄で自動）, name: card_title, widget: string, required: false}
-  - {label: SNSカード説明（空欄で自動）, name: card_description, widget: string, required: false}
-  - {label: SNSカード画像（空欄で自動）, name: card_image, widget: image, required: false}
   - {label: 公開する, name: published, widget: boolean, default: false}

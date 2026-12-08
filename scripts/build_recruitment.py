@@ -57,6 +57,7 @@ def build_recruitment(root,out,scenarios):
         if not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*',f.stem): raise ValueError('invalid recruitment slug')
         s=by_slug.get(d.get('scenario'),{})
         d.pop('share_url',None)
+        for key in ('card_title','card_description','card_image'): d.pop(key,None)
         d['title']=text(d.get('title')) or text(s.get('title')) or '卓募集'
         d['system']=text(d.get('system')) or text(s.get('system'))
         d['duration']=text(d.get('duration')) or text(s.get('duration_display') or s.get('duration'))
@@ -69,9 +70,10 @@ def build_recruitment(root,out,scenarios):
         d['display_images']=images(d.get('trailers')) if mode=='manual' else images(s.get('trailers') or s.get('trailer'))+images(s.get('trailer_batch')) if mode=='scenario' else []
         fields={'info':['players','players_display','setting','age_rating','scenario_type','character_policy','loss_rate','secret_ho','pvp'],'skills':['required_skills','recommended_skills','optional_skills'],'overview':['overview'],'story':['summary'],'ho':['handouts']}
         d['quoted']={k:s[k] for q in (d.get('quotes') or []) for k in fields.get(q,[]) if k in s}
-        title=text(d.get('card_title')) or '【卓募集】'+d['title']
-        description=text(d.get('card_description')) or ' ／ '.join(filter(None,[text(d.get(k)) for k in ('status','role','system','people','schedule','format')])) or '卓募集の詳細はこちら。'
-        image=safe_image(d.get('card_image')) or next(iter(d['display_images']),'') or d['booth'].get('image','')
+        # SNS metadata always follows current recruitment and selected scenario.
+        title='【卓募集】'+(text(s.get('title')) or d['title'])
+        description=' ／ '.join(filter(None,[text(d.get(k)) for k in ('status','role','system','people','schedule','format')])) or '卓募集の詳細はこちら。'
+        image=next(iter(d['display_images']),'') or d['booth'].get('image','')
         if image.startswith('/'): image=origin+image
         url=origin+'/recruitment/'+f.stem+'/'
         imeta=f'<meta property="og:image" content="{esc(image)}"><meta name="twitter:image" content="{esc(image)}">' if image else ''
