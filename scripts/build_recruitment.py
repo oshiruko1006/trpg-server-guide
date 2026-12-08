@@ -49,6 +49,7 @@ def build_recruitment(root,out,scenarios):
     origin=os.environ.get('CF_PAGES_URL','https://trpg-server-guide.pages.dev').rstrip('/')
     # Production canonical URLs stay stable; preview uses its own origin.
     if os.environ.get('CF_PAGES_BRANCH')=='main': origin='https://trpg-server-guide.pages.dev'
+    elif os.environ.get('CF_PAGES_BRANCH')=='recruitment-test': origin='https://recruitment-test.trpg-server-guide.pages.dev'
     cache={}
     for f in sorted((root/'content/recruitment').glob('*.json')):
         d=json.loads(f.read_text(encoding='utf-8'))

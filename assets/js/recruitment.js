@@ -16,5 +16,5 @@ window.VanillaRecruitmentRender=function(d,{el,esc,markdown,sectionCard,scenario
  el.innerHTML='<div class="pl-guide-title"><small>SESSION RECRUITMENT</small><span class="recruit-status '+(open?'is-active':'')+'">'+esc(status)+'</span><h1>'+esc(d.title)+'</h1><p>'+esc([d.role,d.system,d.format].filter(Boolean).join(' ／ '))+'</p></div>'+scenarioGalleryHtml(gallery,d.title)+boothCard+'<div class="pl-guide-tablist" role="tablist" aria-label="募集情報">'+tabs.map((t,i)=>'<button type="button" role="tab" id="recruit-tab-'+i+'" aria-controls="recruit-panel-'+i+'" aria-selected="'+(i===0)+'">'+esc(t.title)+'</button>').join('')+'</div>'+tabs.map((t,i)=>'<div class="pl-guide-tabpanel" role="tabpanel" id="recruit-panel-'+i+'" aria-labelledby="recruit-tab-'+i+'" '+(i?'hidden':'')+'>'+t.body+'</div>').join('');
  const buttons=[...el.querySelectorAll('[role=tab]')],panels=[...el.querySelectorAll('[role=tabpanel]')];buttons.forEach((b,i)=>b.addEventListener('click',()=>{buttons.forEach((x,j)=>x.setAttribute('aria-selected',String(i===j)));panels.forEach((x,j)=>{x.hidden=i!==j;if(i===j){x.classList.remove('pl-guide-tab-enter');void x.offsetWidth;x.classList.add('pl-guide-tab-enter')}})}));
  el.querySelectorAll('.recruit-booth img').forEach(x=>x.addEventListener('error',()=>x.remove()));
- bindScenarioGallery();
+ bindScenarioGallery(el,gallery,d.title);
 };
