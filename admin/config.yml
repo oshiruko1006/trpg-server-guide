@@ -519,12 +519,7 @@ collections:
   - {label: セッション形式, name: format, widget: string, required: false}
   - {label: システム（空欄なら引用）, name: system, widget: string, required: false}
   - {label: 所要時間（空欄なら引用）, name: duration, widget: string, required: false}
-  - {label: トレーラーの表示方法, name: trailer_mode, widget: select, options: [{label: 登録済みシナリオから引用, value: scenario}, {label: 画像を登録, value: manual}, {label: BOOTHリンクカード, value: booth}, {label: 画像なし, value: none}], default: none}
-  - label: 手動トレーラー
-    name: trailers
-    widget: list
-    required: false
-    field: {label: 画像, name: image, widget: image}
+  - {label: トレーラーの表示方法, name: trailer_mode, widget: select, options: [{label: 登録済みシナリオから引用, value: scenario}, {label: BOOTHリンクカード, value: booth}, {label: 画像なし, value: none}], default: none}
   - {label: BOOTH商品URL（公開ページのみ）, name: booth_url, widget: string, required: false, hint: 商品画像とタイトルを公開時に取得します。取得できなければテキストリンクになります。}
   - {label: 引用するシナリオ情報, name: quotes, widget: select, multiple: true, required: false, options: [{label: 基本情報, value: info}, {label: 技能, value: skills}, {label: 概要, value: overview}, {label: あらすじ, value: story}, {label: 公開HO, value: ho}]}
   - {label: 募集概要, name: intro, widget: vanilla_markdown, required: false}
