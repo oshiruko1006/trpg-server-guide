@@ -90,3 +90,7 @@ print(f'Built {out}; published scenarios: {len(items)}; hidden scenarios exclude
 
 from build_pl_guides import build_pl_guides
 build_pl_guides(root, out)
+
+# The isolated recruitment CMS must revalidate its shell and schema after updates.
+with (out / "_headers").open("a", encoding="utf-8") as f:
+    f.write("\n/admin/recruitment-test/*\n  Cache-Control: no-cache, must-revalidate\n")
