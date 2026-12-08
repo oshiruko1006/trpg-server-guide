@@ -1,0 +1,16 @@
+/* Optional date field: retain native picker hit area on mobile. */
+#nc-root .recruitment-date-control{margin:0;padding:0;border:0;background:transparent;min-width:0}
+#nc-root .recruitment-date-row{display:flex;align-items:stretch;gap:8px;min-width:0}
+#nc-root .recruitment-date-input{position:relative;flex:1;min-width:0}
+#nc-root .recruitment-date-input input[type=date]{display:block;box-sizing:border-box;width:100%;min-width:0;max-width:100%;min-height:44px;padding:10px 12px;border:1px solid #a9c4b8;border-radius:6px;background:#fff;color:#4b4038;font:inherit;appearance:auto;cursor:pointer}
+#nc-root .recruitment-date-placeholder{position:absolute;top:50%;left:12px;transform:translateY(-50%);pointer-events:none;background:#fff;color:#857467;font:inherit}
+#nc-root .recruitment-date-row button{flex:0 0 auto;white-space:nowrap;padding:8px 12px}
+html[data-theme="dark"] #nc-root .recruitment-date-input input[type=date]{background:#282722!important;color:#e5dfd4!important;border-color:#47483f!important;color-scheme:dark}
+html[data-theme="dark"] #nc-root .recruitment-date-placeholder{background:#282722;color:#bcb9aa}
+
+#nc-root .recruitment-choice-control{margin:6px 0 0;gap:8px}
+#nc-root .recruitment-choice-control select,#nc-root .recruitment-choice-control input[type=text],#nc-root .recruitment-choice-control input[type=date]{display:block;box-sizing:border-box;width:100%;min-width:0;max-width:100%;min-height:44px;padding:10px 12px;border:1px solid #a9c4b8;border-radius:6px;background:#fff;color:#4b4038;font:inherit}
+#nc-root .recruitment-custom-wrap{display:grid;gap:5px;min-width:0;padding:8px 0 0}
+#nc-root .recruitment-custom-wrap>span{font-size:12px;font-weight:600;color:#62776b}
+html[data-theme="dark"] #nc-root .recruitment-choice-control :is(select,input){background:#282722!important;color:#e5dfd4!important;border-color:#47483f!important}
+html[data-theme="dark"] #nc-root .recruitment-custom-wrap>span{color:#bcb9aa}
