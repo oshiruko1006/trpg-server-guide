@@ -13,6 +13,50 @@ class Share extends R.Component{
  render(){const m=location.hash.match(/\/collections\/recruitment\/entries\/([^/?#]+)/);const slug=m&&m[1].replace(/\.json$/,'');const url=slug&&/^[a-z0-9-]+$/.test(slug)?'https://recruitment-test.trpg-server-guide.pages.dev/recruitment/'+slug+'/':'';
  return h('div',{className:'pl-admin'},url?h('div',{className:'pl-admin-link'},h('input',{readOnly:true,value:url,onFocus:e=>e.target.select()}),h('button',{type:'button',onClick:()=>navigator.clipboard.writeText(url).catch(()=>window.prompt('共有URLをコピーしてください',url))},'URLをコピー'),h('p',null,'公開処理完了後に閲覧できます。')):h('p',null,'新規保存後、編集画面を開くと共有URLが表示されます。'));}
 }
+
+const presets={
+ people:['1人','2人','3人','4人','5人','6人','若干名','KP 1名','PL 1名','PL 2名','KP・PL 各1名'],
+ schedule:['日程すり合わせ','日程固定','要相談','未定','平日夜','土日祝','長期日程'],
+ deadline:['集まり次第締切','期限なし','要相談'],
+ format:['ボイスセッション','テキストセッション','半テキストセッション','要相談'],
+ system:['CoC6版','CoC7版','エモクロアTRPG','マーダーミステリー','その他TRPG'],
+ duration:['1時間','2時間','3時間','4時間','5時間','6時間','7時間','8時間','10時間','12時間','短編','中編','長編','超長編','要相談']
+};
+const dateKind=k=>k==='schedule'||k==='deadline';
+function dateValue(v){
+ const m=String(v||'').match(/^(\d{4})[-年](\d{1,2})[-月](\d{1,2})日?$/);
+ if(!m)return '';
+ const iso=m[1]+'-'+m[2].padStart(2,'0')+'-'+m[3].padStart(2,'0');
+ const d=new Date(iso+'T00:00:00Z');
+ return Number.isFinite(d.getTime())&&d.toISOString().slice(0,10)===iso?iso:'';
+}
+function formatDate(v){const iso=dateValue(v);if(!iso)return '';const [y,m,d]=iso.split('-');return y+'年'+Number(m)+'月'+Number(d)+'日';}
+function modeFor(v,k){return v?(presets[k]||[]).includes(v)?'preset':dateKind(k)&&dateValue(v)?'date':'custom':dateKind(k)?'date':'blank';}
+class Choice extends R.Component{
+ constructor(p){super(p);this.state={mode:null};}
+ render(){
+  const p=this.props,k=p.field?.get?.('choice_kind')||'',v=String(p.value||''),opts=presets[k]||[],canDate=dateKind(k);
+  const mode=this.state.mode||modeFor(v,k);
+  const chosen=mode==='preset'&&opts.includes(v)?v:mode==='date'?'__date':mode==='custom'?'__custom':'';
+  const select=e=>{
+   const x=e.target.value;
+   if(x==='__date'){this.setState({mode:'date'});return;}
+   if(x==='__custom'){this.setState({mode:'custom'});return;}
+   this.setState({mode:x?'preset':'blank'});p.onChange(x);
+  };
+  return h('div',{className:'pl-admin-field'},
+   h('select',{id:p.forID,value:chosen,onChange:select,'aria-label':p.field?.get?.('label')||'選択'},
+    h('option',{value:''},k==='system'||k==='duration'?'未設定（シナリオから引用）':'未設定'),
+    ...opts.map(x=>h('option',{key:x,value:x},x)),
+    canDate?h('option',{value:'__date'},'カレンダーから日付を選択'):null,
+    h('option',{value:'__custom'},'その他・自由入力')),
+   mode==='date'?h('div',{className:'pl-admin-field'},h('input',{type:'date',value:dateValue(v),onChange:e=>p.onChange(formatDate(e.target.value)),'aria-label':(p.field?.get?.('label')||'日付')+'の日付'}),v&&!dateValue(v)?h('p',{className:'pl-admin-status'},'現在の値：'+v+'（日付を選ぶまで保持されます）'):null):null,
+   mode==='custom'?h('input',{type:'text',value:v,onChange:e=>p.onChange(e.target.value),placeholder:k==='schedule'?'例：2027年4〜5月、複数日程など':'自由入力','aria-label':'自由入力'}):null
+  );
+ }
+}
+window.CMS.registerWidget('recruitment_choice',Choice);
+
 window.CMS.registerWidget('recruitment_scenario',Scenario);
 window.CMS.registerWidget('recruitment_url',Share);
 })();
