@@ -25,11 +25,14 @@ collections:
   - {label: 募集区分, name: role, widget: select, options: [KP募集, PL募集, KP・PL募集, 相方募集, その他], default: PL募集}
   - {label: 募集状況, name: status, widget: select, options: [募集前, 募集中, 募集締切, 立卓済, 中止], default: 募集中}
   - {label: 募集人数, name: people, widget: recruitment_choice, choice_kind: people, required: false}
+  - {label: 決定済みKP, name: confirmed_kp, widget: string, required: false, hint: KP名など。未入力なら公開ページには表示されません。}
+  - {label: 決定済みPL, name: confirmed_pl, widget: string, required: false, hint: 複数人の場合は読点などで区切って入力できます。}
   - {label: 開催時期・日程, name: schedule, widget: recruitment_choice, choice_kind: schedule, required: false}
   - {label: 募集締切, name: deadline, widget: recruitment_date, required: false, hint: 未入力でも公開できます。}
   - {label: セッション形式, name: format, widget: recruitment_choice, choice_kind: format, required: false}
   - {label: システム（空欄なら引用）, name: system, widget: recruitment_choice, choice_kind: system, required: false}
   - {label: 所要時間（空欄なら引用）, name: duration, widget: recruitment_choice, choice_kind: duration, required: false}
+  - {label: 想定時間帯, name: session_hours, widget: string, required: false, hint: 例：21:00〜24:00、土日13:00〜18:00など。実際に卓を行う時間帯です。}
   - {label: トレーラーの表示方法, name: trailer_mode, widget: select, options: [{label: 登録済みシナリオから引用, value: scenario}, {label: BOOTHリンクカード, value: booth}, {label: 画像なし, value: none}], default: none}
   - {label: BOOTH商品URL（公開ページのみ）, name: booth_url, widget: string, required: false, hint: 商品画像とタイトルを公開時に取得します。取得できなければテキストリンクになります。}
   - {label: 引用するシナリオ情報, name: quotes, widget: select, multiple: true, required: false, options: [{label: 基本情報, value: info}, {label: 技能, value: skills}, {label: 概要, value: overview}, {label: あらすじ, value: story}, {label: 公開HO, value: ho}]}
