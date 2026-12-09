@@ -1,0 +1,47 @@
+{
+  "title": "U.N.オーエンの解剖",
+  "reading": "ゆーえぬおーえんのかいぼう",
+  "trailers": [
+    [
+      "/assets/images/trailer1.png"
+    ],
+    [
+      "/assets/images/trailer2.png"
+    ]
+  ],
+  "system": "CoC6版",
+  "age_rating": "全年齢",
+  "setting": "現代日本",
+  "character_policy": "どちらも可",
+  "players": "2PL",
+  "kpc_allowed": true,
+  "duration": "短編",
+  "duration_display": "3時間程度",
+  "preparation_status": "読了済",
+  "kp_experienced": false,
+  "scenario_type": "クローズド",
+  "loss_rate": "低",
+  "recommended_skills": "目星、図書館、英語\nSAN値40程度以上",
+  "optional_skills": "博物学、地質学、人類学、オカルト、生物学",
+  "tags": [
+    "探索中心",
+    "謎解き有",
+    "協力型",
+    "クラシック",
+    "サスペンス"
+  ],
+  "overview": "――そしてそこに何が残った？\n\n{{small:短時間でスリルを味わいつつ、HO職業としての仕事ができるシナリオ。}}",
+  "summary": "夏のある夜、探索者はある遺体の司法解剖を依頼される。\nつい先ほど発覚した事件の捜査の一環である、とのこと。\n腐敗が進みやすいこの季節、『翌朝まで』に探索者は『彼女』の死因を突き留めなくてはならない。",
+  "handouts": [
+    {
+      "title": "HO1：医師",
+      "body": "あなたは司法解剖を依頼された『医師』である。\n法医学医でも構わないし、人手がないなどの理由で監察医や外科医でもよい。\n\n必須技能：＜医学＞"
+    },
+    {
+      "title": "HO2：警察官",
+      "body": "あなたは司法解剖に立ち会っている『警察官』である。捜査一課が望ましい。\n\n推奨技能：＜図書館＞"
+    }
+  ],
+  "cautions": "- 本シナリオは映画『ジェーン・ドゥの解剖』のオマージュ作品である。映画の一部ネタバレを含む。映画を見ていると「絶望」、見ていないと「混乱」が味わえる。どちらでも問題はない。\n- 謎解き要素がある。",
+  "published": true
+}
