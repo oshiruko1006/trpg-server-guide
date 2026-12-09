@@ -19,3 +19,9 @@ html[data-theme="dark"] #nc-root .recruitment-custom-wrap>span{color:#bcb9aa}
 #nc-root .recruitment-selected-date{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 10px;border:1px solid #a9c4b8;border-radius:6px;min-width:0}
 #nc-root .recruitment-selected-date button{flex:none;min-height:36px;padding:4px 10px}
 html[data-theme="dark"] #nc-root .recruitment-selected-date{border-color:#47483f}
+
+/* Keep the date picker compact without shrinking the touch target. */
+#nc-root .recruitment-choice-control>.recruitment-multi-dates{margin:0;padding:0;gap:5px}
+#nc-root .recruitment-multi-dates .recruitment-date-list:empty{display:none}
+#nc-root .recruitment-multi-dates .recruitment-custom-wrap{margin:0;padding:0;gap:4px}
+#nc-root .recruitment-multi-dates .pl-admin-status{margin:0;padding:0;line-height:1.4}
