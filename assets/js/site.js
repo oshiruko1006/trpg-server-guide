@@ -2,7 +2,7 @@
 const esc = value => String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
 const el = document.getElementById('content');
 const page = document.body.dataset.page;
-const urls = {home:'/data/home.json',character:'/data/character.json',request:'/data/request.json',scenario:'/data/scenarios.json',detail:'/data/scenarios.json','pl-guide':'./guide.json'};
+const urls = {home:'/data/home.json',character:'/data/character.json',request:'/data/request.json',scenario:'/data/scenarios.json',detail:'/data/scenarios.json','pl-guide':'./guide.json',recruitment:'./recruitment.json'};
 
 // Render a limited, HTML-escaped Markdown subset without allowing raw HTML or script URLs.
 function inlineMd(value) {
@@ -25,7 +25,7 @@ function inlineMd(value) {
 }
 // Standalone Markdown image lines: only public raster images, no raw HTML.
 function scenarioMarkdownImage(line){
-  if(page!=='detail'&&page!=='pl-guide')return '';
+  if(page!=='detail'&&page!=='pl-guide'&&page!=='recruitment')return '';
   const match=line.trim().match(/^!\[([^\]\n]*)\]\(((?:\/assets\/images\/|https:\/\/)[^\s<>"'\\()]+)\)$/i);
   if(!match||!/\.(?:png|jpe?g|gif|webp|avif|bmp|ico)(?:[?#].*)?$/i.test(match[2]))return '';
   const src=match[2],caption=match[1];
@@ -189,6 +189,7 @@ const bindScenarioGallery = (el,images,title) => {
 };
 
 fetch(urls[page]).then(r=>{if(!r.ok)throw Error('load');return r.json();}).then(async d=>{
+  if(page==='recruitment'){window.VanillaRecruitmentRender(d,{el,esc,markdown,sectionCard,trailerUrls,scenarioGalleryHtml,bindScenarioGallery});return;}
   if(page==='pl-guide'){ await window.VanillaPLGuideRender(d, {el,esc,markdown,sectionCard,trailerUrls,scenarioGalleryHtml,bindScenarioGallery}); return; }
   if(page==='home'){
     const sections = d.sections || (d.rules?[{heading:'ルール',body:d.rules}]:[]);

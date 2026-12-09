@@ -94,3 +94,6 @@ build_pl_guides(root, out)
 # The isolated recruitment CMS must revalidate its shell and schema after updates.
 with (out / "_headers").open("a", encoding="utf-8") as f:
     f.write("\n/admin/recruitment-test/*\n  Cache-Control: no-cache, must-revalidate\n")
+
+from build_recruitment import build_recruitment
+build_recruitment(root, out, items)

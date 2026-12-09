@@ -496,3 +496,58 @@ collections:
     widget: boolean
     default: false
     hint: OFFにして保存・デプロイすると現在の限定ページが非公開になります。
+
+- name: recruitment
+  label: RECRUITMENT（卓募集）
+  folder: content/recruitment
+  create: true
+  extension: json
+  format: json
+  slug: '{{year}}{{month}}{{day}}-{{hour}}{{minute}}{{second}}'
+  identifier_field: title
+  editor:
+    preview: false
+  fields:
+  - {label: 募集タイトル, name: title, widget: string}
+  - {label: 共有URL（保存後に有効）, name: share_url, widget: recruitment_url, required: false}
+  - {label: 登録済みシナリオ（任意）, name: scenario, widget: recruitment_scenario, required: false}
+  - {label: 募集区分, name: role, widget: select, options: [KP募集, PL募集, KP・PL募集, 相方募集, その他], default: PL募集}
+  - {label: 募集状況, name: status, widget: select, options: [募集前, 募集中, 募集締切, 立卓済, 中止], default: 募集中}
+  - {label: 募集人数, name: people, widget: recruitment_choice, choice_kind: people, required: false}
+  - {label: 決定済みメンバー, name: confirmed_members, widget: string, required: false, hint: 例：KP：〇〇／PL：△△・□□。空欄なら表示しません。}
+  - {label: 開催時期・日程, name: schedule, widget: recruitment_choice, choice_kind: schedule, required: false}
+  - {label: セッション形式, name: format, widget: recruitment_choice, choice_kind: format, required: false}
+  - {label: システム（空欄なら引用）, name: system, widget: recruitment_choice, choice_kind: system, required: false}
+  - {label: 想定時間帯, name: session_hours, widget: string, required: false, hint: 例：21:00〜24:00、土日13:00〜18:00など。実際に卓を行う時間帯です。}
+  - {label: 募集締切, name: deadline, widget: recruitment_choice, choice_kind: deadline, required: false, hint: 未入力でも公開できます。}
+  - {label: トレーラーの表示方法, name: trailer_mode, widget: select, options: [{label: 登録済みシナリオから引用, value: scenario}, {label: BOOTHリンクカード, value: booth}, {label: 画像なし, value: none}], default: none}
+  - {label: BOOTH商品URL（公開ページのみ）, name: booth_url, widget: string, required: false, hint: 商品画像とタイトルを公開時に取得します。取得できなければテキストリンクになります。}
+  - {label: 引用するシナリオ情報, name: quotes, widget: select, multiple: true, required: false, options: [{label: 基本情報, value: info}, {label: 技能, value: skills}, {label: 概要, value: overview}, {label: あらすじ, value: story}, {label: 公開HO, value: ho}]}
+  - {label: 募集概要, name: intro, widget: vanilla_markdown, required: false}
+  - {label: 募集条件, name: requirements, widget: vanilla_markdown, required: false}
+  - {label: 注意事項, name: notes, widget: vanilla_markdown, required: false}
+  - {label: 応募方法, name: application, widget: vanilla_markdown, required: false}
+  - label: 自由追加ブロック
+    hint: 募集概要の末尾に表示されます。別タブにはなりません。
+    name: tabs
+    widget: list
+    required: false
+    summary: '{{fields.title}}'
+    fields:
+    - {label: 管理用グループ名, name: title, widget: string, required: false}
+    - label: 情報ブロック
+      name: blocks
+      widget: list
+      required: false
+      summary: '{{fields.heading}}'
+      fields:
+      - {label: 題目, name: heading, widget: string}
+      - {label: 英語見出し, name: heading_en, widget: string, required: false}
+      - {label: 常に開く, name: always_open, widget: boolean, default: false, required: false}
+      - {label: 本文, name: body, widget: vanilla_markdown, required: false}
+      - label: 添付画像
+        name: images
+        widget: list
+        required: false
+        field: {label: 画像, name: image, widget: image}
+  - {label: 公開する, name: published, widget: boolean, default: false}
