@@ -532,6 +532,8 @@ collections:
     name: tabs
     widget: list
     required: false
+    default: []
+    min: 0
     summary: '{{fields.title}}'
     fields:
     - {label: 管理用グループ名, name: title, widget: string, required: false}
@@ -539,6 +541,8 @@ collections:
       name: blocks
       widget: list
       required: false
+      default: []
+      min: 0
       summary: '{{fields.heading}}'
       fields:
       - {label: 題目, name: heading, widget: string}
@@ -549,5 +553,7 @@ collections:
         name: images
         widget: list
         required: false
+        default: []
+        min: 0
         field: {label: 画像, name: image, widget: image}
   - {label: 公開する, name: published, widget: boolean, default: false}

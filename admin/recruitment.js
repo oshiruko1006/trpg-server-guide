@@ -30,7 +30,8 @@ function dateValue(v){
  return Number.isFinite(d.getTime())&&d.toISOString().slice(0,10)===iso?iso:'';
 }
 function formatDate(v){const iso=dateValue(v);if(!iso)return '';const [y,m,d]=iso.split('-');return y+'年'+Number(m)+'月'+Number(d)+'日';}
-function modeFor(v,k){return v?(presets[k]||[]).includes(v)?'preset':dateKind(k)&&dateValue(v)?'date':'custom':dateKind(k)?'date':'blank';}
+function scheduleDates(v){const parts=String(v||'').trim().split(/[、，,／\n]+/).map(x=>dateValue(x.trim()));return parts.length&&parts.every(Boolean)?[...new Set(parts)].sort():[];}
+function modeFor(v,k){return v?(presets[k]||[]).includes(v)?'preset':dateKind(k)&&scheduleDates(v).length?'date':'custom':dateKind(k)?'date':'blank';}
 class Choice extends R.Component{
  constructor(p){super(p);this.state={mode:null};}
  render(){
@@ -48,12 +49,21 @@ class Choice extends R.Component{
    h('select',{id:p.forID,value:chosen,onChange:select,'aria-label':p.field?.get?.('label')||'選択'},
     h('option',{value:''},k==='system'||k==='duration'?'未設定（シナリオから引用）':'未設定'),
     ...opts.map(x=>h('option',{key:x,value:x},x)),
-    canDate?h('option',{value:'__date'},'カレンダーから日付を選択'):null,
+    canDate?h('option',{value:'__date'},'カレンダーから日付を選択（複数可）'):null,
     h('option',{value:'__custom'},'その他・自由入力')),
-   mode==='date'?h('div',{className:'pl-admin-field'},h('input',{type:'date',value:dateValue(v),onChange:e=>p.onChange(formatDate(e.target.value)),'aria-label':(p.field?.get?.('label')||'日付')+'の日付'}),v&&!dateValue(v)?h('p',{className:'pl-admin-status'},'現在の値：'+v+'（日付を選ぶまで保持されます）'):null):null,
+   mode==='date'?renderScheduleDates(p,v):null,
    mode==='custom'?h('label',{className:'recruitment-custom-wrap'},h('span',null,'自由入力'),h('input',{className:'recruitment-custom-input',type:'text',value:v,onChange:e=>p.onChange(e.target.value),placeholder:k==='schedule'?'例：2027年4〜5月、複数日程など':'内容を入力','aria-label':'自由入力'})):null
   );
  }
+}
+function renderScheduleDates(p,v){
+ const dates=scheduleDates(v);
+ const save=next=>p.onChange([...new Set(next)].sort().map(formatDate).join('、'));
+ return h('div',{className:'pl-admin-field recruitment-multi-dates'},
+  h('div',{className:'recruitment-date-list'},...dates.map(iso=>h('div',{key:iso,className:'recruitment-selected-date'},h('span',null,formatDate(iso)),h('button',{type:'button','aria-label':formatDate(iso)+'を削除',onClick:()=>save(dates.filter(x=>x!==iso))},'削除')))),
+  h('label',{className:'recruitment-custom-wrap'},h('span',null,'日付を追加（複数選択可）'),h('input',{type:'date',value:'',onChange:e=>{const iso=dateValue(e.target.value);if(iso)save([...dates,iso]);},'aria-label':'開催日を追加'})),
+  v&&!dates.length?h('p',{className:'pl-admin-status'},'現在の値：'+v+'（日付を選ぶまで保持されます）'):null
+ );
 }
 function renderDeadline(p){
   const v=String(p.value||''),iso=dateValue(v);
