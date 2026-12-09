@@ -8,3 +8,13 @@ body[data-page="recruitment"] .scenario-gallery-viewer{width:90%;max-width:680px
 .recruit-booth span{display:grid;gap:6px;min-width:0;overflow-wrap:anywhere}
 .recruit-booth small{color:var(--theme-fg-587a6b,#587a6b)}
 @media(max-width:600px){body[data-page="recruitment"] .scenario-gallery-viewer{width:100%}.recruit-booth img{width:82px}}
+
+/* Compact overview only; scenario facts retain their existing card layout. */
+.recruit-summary-highlight{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:12px 16px;border-radius:9px;background:var(--theme-bg-d6ece0,#d6ece0);color:var(--theme-fg-3b6b58,#3b6b58);font-weight:600;margin:0 0 8px;overflow-wrap:anywhere}
+.recruit-summary-highlight strong{font-size:1.25rem;margin-left:auto}
+.recruit-summary-list{margin:0;padding:0}
+.recruit-summary-list>div{display:grid;grid-template-columns:minmax(0,42%) minmax(0,1fr);gap:12px;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--theme-line-d5e2d8,#d5e2d8)}
+.recruit-summary-list>div:last-child{border:0;padding-bottom:0}
+.recruit-summary-list dt{font-size:.84rem;color:var(--theme-fg-587a6b,#587a6b);overflow-wrap:anywhere}
+.recruit-summary-list dd{margin:0;line-height:1.65;font-weight:600;overflow-wrap:anywhere;white-space:pre-wrap}
+@media(max-width:360px){.recruit-summary-list>div{grid-template-columns:minmax(0,42%) minmax(0,1fr);gap:8px;padding:8px 0}.recruit-summary-highlight{padding:10px 12px}}
