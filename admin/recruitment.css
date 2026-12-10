@@ -25,3 +25,14 @@ html[data-theme="dark"] #nc-root .recruitment-selected-date{border-color:#47483f
 #nc-root .recruitment-multi-dates .recruitment-date-list:empty{display:none}
 #nc-root .recruitment-multi-dates .recruitment-custom-wrap{margin:0;padding:0;gap:4px}
 #nc-root .recruitment-multi-dates .pl-admin-status{margin:0;padding:0;line-height:1.4}
+
+#nc-root .recruitment-calendar-toggle{min-height:44px;width:100%;padding:8px 10px;border:1px solid #a9c4b8;border-radius:6px;background:transparent;color:inherit;font:inherit}
+#nc-root .recruitment-calendar{display:grid;gap:6px;padding:8px;border:1px solid #a9c4b8;border-radius:8px;min-width:0}
+#nc-root .recruitment-calendar-nav{display:grid;grid-template-columns:44px 1fr 44px;align-items:center;text-align:center;gap:4px}
+#nc-root .recruitment-calendar-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px;text-align:center}
+#nc-root .recruitment-calendar button{min-width:0;min-height:40px;padding:2px;border:1px solid #a9c4b8;border-radius:6px;background:transparent;color:inherit;font:inherit}
+#nc-root .recruitment-calendar-grid button[aria-pressed="true"]{background:#cfe8d9;color:#285745;border-color:#83b29c;font-weight:700}
+#nc-root .recruitment-calendar-week{font-size:.8rem;padding:4px 0}
+#nc-root .recruitment-calendar-selected{white-space:pre-line;line-height:1.5;font-size:.85rem}
+html[data-theme="dark"] #nc-root .recruitment-calendar,html[data-theme="dark"] #nc-root .recruitment-calendar button,html[data-theme="dark"] #nc-root .recruitment-calendar-toggle{border-color:#555d55}
+html[data-theme="dark"] #nc-root .recruitment-calendar-grid button[aria-pressed="true"]{background:#355b49;color:#e2f2e8;border-color:#82aa93}
