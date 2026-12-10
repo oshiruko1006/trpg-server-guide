@@ -4,12 +4,15 @@
   "status": "募集中",
   "people": "1人",
   "confirmed_members": "KP：SAKUMA／PL：おしるこ、ロパン",
-  "schedule": "",
+  "schedule": "2027年3月17日、2027年3月18日、2027年3月22日、2027年3月25日、2027年3月26日、2027年3月28日、2027年3月29日、2027年3月31日",
   "format": "ボイスセッション",
   "system": "CoC6版",
-  "trailer_mode": "none",
+  "session_hours": "21:00〜25:00",
+  "trailer_mode": "booth",
   "booth_url": "https://booth.pm/ja/items/2117487",
-  "requirements": "- KPorPLのFF内\n- 心身ともに健康な成人済み\n- 必要なレスポンスに早く対応できる、期限が守れる\n- 報連相がしっかりできる",
+  "intro": "**3/22（月）と3/28（日）は終日卓**となります。\n6〜8時間程度の想定で、詳細な時間はPL決定後に全体で相談予定です。",
+  "requirements": "- KPorPLのFF内\n- 心身ともに健康な成人済み\n- 必要なレスポンスに早く対応できる、期限が守れる\n- 報連相がしっかりできる\n- 4月も日程が入れられる",
+  "application": "- 募集ツイートにリプライ\n{{small:ふぁぼりつは募集と見なしません}}",
   "tabs": [],
   "published": true
 }
