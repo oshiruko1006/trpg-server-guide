@@ -98,7 +98,8 @@ collections:
         value: closed
     - label: 受付状況の説明
       name: status_message
-      widget: text
+      widget: vanilla_markdown
+      hint: 改行を保持し、Markdown記法も公開ページに反映します
     - label: KP依頼について
       name: kp_about
       widget: vanilla_markdown
