@@ -106,3 +106,11 @@ header {
   background-color: var(--theme-bg-fffdfa,#fffdfa);
   box-shadow: 0 1px 0 rgba(96, 75, 62, .12);
 }
+
+/* Five menu items remain on a single row on phones. */
+@media(max-width:600px){
+  header nav {flex-wrap:nowrap;gap:2px;}
+  header nav a {flex:0 1 auto;min-width:0;white-space:nowrap;}
+  header nav a span {font-size:clamp(9px,2.8vw,11px)!important;letter-spacing:0!important;}
+  header nav a small {font-size:clamp(8px,2.3vw,9px)!important;}
+}
