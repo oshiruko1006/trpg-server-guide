@@ -15,6 +15,7 @@
   "secret_ho": "あり",
   "players": "2PL",
   "kpc_allowed": true,
+  "duration": "長編",
   "duration_display": " 26～30時間",
   "preparation_status": "所持・未読",
   "kp_experienced": false,
