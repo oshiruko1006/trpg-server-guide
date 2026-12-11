@@ -24,6 +24,7 @@
   "duration_display": "2時間半～",
   "preparation_status": "準備完了",
   "kp_experienced": true,
+  "scenario_type": "シティ",
   "loss_rate": "その他",
   "loss_rate_custom": "無",
   "recommended_skills": "探索技能",
