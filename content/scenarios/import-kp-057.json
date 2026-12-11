@@ -1,16 +1,48 @@
 {
   "title": "口渇ルルパ",
-  "players": "2PL",
-  "published": true,
-  "age_rating": "R-18",
-  "preparation_status": "準備完了",
-  "kp_experienced": true,
-  "system": "CoC6版",
   "reading": "こうかつるるぱ",
+  "trailer_batch": [
+    "/assets/images/%E3%83%AB%E3%83%AB%E3%83%91_01.png",
+    "/assets/images/%E3%83%AB%E3%83%AB%E3%83%91_02.jpg",
+    "/assets/images/%E3%83%AB%E3%83%AB%E3%83%91_03.jpg",
+    "/assets/images/%E3%83%AB%E3%83%AB%E3%83%91_04.jpg"
+  ],
+  "system": "CoC6版",
+  "age_rating": "R-18",
+  "setting": "現代日本",
+  "character_policy": "新規限定",
+  "secret_ho": "あり",
+  "pvp": "なし",
+  "players": "2PL",
   "kpc_allowed": true,
   "duration": "中編",
   "duration_display": "18時間",
-  "character_policy": "新規限定",
-  "secret_ho": "あり",
-  "pvp": "なし"
+  "preparation_status": "準備完了",
+  "kp_experienced": true,
+  "scenario_type": "クローズド",
+  "loss_rate": "高",
+  "recommended_skills": "目星、聞き耳、図書館 他各HOに記載",
+  "tags": [
+    "RP中心",
+    "探索中心",
+    "NPC交流多め",
+    "協力型",
+    "うちよそ",
+    "エログロ",
+    "因習村"
+  ],
+  "overview": "君と僕は2人で1つ、わかつことはないだろう\n　　 ───そうだろ、ルルパ",
+  "summary": "貴方達はこの村で生まれた、唯一無二のパートナーである。\nこの村の掟として、赤子の頃から必ず2人1組で育てられる。君はその運命の相手。何をするのも君が一緒、おはようからおやすみまで。だけど、一日の過ごし方や立場はこんなに違う。\n2日後にはついに成人の日を迎える、この村の成人は15歳。\n祝福の中、僕らは変わらず共にあろう──約束。",
+  "handouts": [
+    {
+      "title": "HOフォーク／ 勤勉のルパ",
+      "body": "貴方はこの村で■■■た。\n厳しい規則を強いられており、勉強の毎日だ。\n成人の日までに■■なければ。愛しい君よ。"
+    },
+    {
+      "title": "HOナイフ ／ 美しきルル",
+      "body": "貴方はこの村の■■■だ。\n蝶よ花よと育てられ、美しい見目をしている。\n成人の日までに■■なければ。愛しい君よ。"
+    }
+  ],
+  "cautions": "- このシナリオにはR18-G要素が含まれます。暴力やセンシティブ表現など人によっては不快に思うような描写があります。ご注意ください。\n- 苦手/地雷に関してはKPPL間で事前確認を行って下さい。卓中で起こったトラブルには一切責任を負いません。\n- 一部神話生物の独自解釈が含まれます。\n- この物語はフィクションであり、実在のものとは一切関係ありません。",
+  "published": true
 }
