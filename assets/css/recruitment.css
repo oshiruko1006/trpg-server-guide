@@ -18,3 +18,7 @@ body[data-page="recruitment"] .scenario-gallery-viewer{width:90%;max-width:680px
 .recruit-summary-list dt{font-size:.84rem;color:var(--theme-fg-587a6b,#587a6b);overflow-wrap:anywhere}
 .recruit-summary-list dd{margin:0;line-height:1.65;font-weight:600;overflow-wrap:anywhere;white-space:pre-wrap}
 @media(max-width:360px){.recruit-summary-list>div{grid-template-columns:minmax(0,42%) minmax(0,1fr);gap:8px;padding:8px 0}.recruit-summary-highlight{padding:10px 12px}}
+
+.recruit-summary-list dd.recruit-member-list{display:grid;gap:3px;white-space:normal}
+.recruit-member-row{display:block;overflow-wrap:anywhere}
+.recruit-member-row a{color:var(--theme-fg-3b6b58,#3b6b58);text-decoration:underline;text-underline-offset:3px}

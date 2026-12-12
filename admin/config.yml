@@ -515,7 +515,7 @@ collections:
   - {label: 募集区分, name: role, widget: select, options: [KP募集, PL募集, KP・PL募集, 相方募集, その他], default: PL募集}
   - {label: 募集状況, name: status, widget: select, options: [募集前, 募集中, 募集締切, 立卓済, 中止], default: 募集中}
   - {label: 募集人数, name: people, widget: recruitment_choice, choice_kind: people, required: false}
-  - {label: 決定済みメンバー, name: confirmed_members, widget: string, required: false, hint: 例：KP：〇〇／PL：△△・□□。空欄なら表示しません。}
+  - {label: 決定済みメンバー, name: confirmed_members, widget: recruitment_members, required: false, hint: 1人ずつ追加できます。リンクは任意（https:// または http://）。}
   - {label: 開催時期・日程, name: schedule, widget: recruitment_choice, choice_kind: schedule, required: false}
   - {label: セッション形式, name: format, widget: recruitment_choice, choice_kind: format, required: false}
   - {label: システム（空欄なら引用）, name: system, widget: recruitment_choice, choice_kind: system, required: false}

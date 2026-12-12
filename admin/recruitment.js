@@ -87,6 +87,30 @@ function renderDeadline(p){
    v&&!iso?h('p',{className:'pl-admin-status'},'以前の設定：'+v+'（日付を選択するかクリアできます）'):null
   );
 }
+function memberRows(value){
+ const raw=value&&typeof value.toJS==='function'?value.toJS():value;
+ if(Array.isArray(raw))return raw.map(x=>({role:['KP','PL'].includes(x?.role)?x.role:'',name:String(x?.name??''),url:String(x?.url??'')}));
+ const s=String(raw??'').trim();if(!s)return [];
+ const parts=s.split(/(?:[／/\n]\s*|\s+)(?=(?:KP|PL)\s*[:：])/i);
+ return parts.flatMap(part=>{const m=part.trim().match(/^(KP|PL)\s*[:：]\s*([\s\S]*)$/i);return m?m[2].split(/[、，,]/).map(name=>({role:m[1].toUpperCase(),name:name.trim(),url:''})).filter(x=>x.name):[{role:'',name:part.trim(),url:''}];});
+}
+
+class Members extends R.Component{
+ render(){
+  const p=this.props,rows=memberRows(p.value);
+  const save=next=>p.onChange(next);
+  const edit=(i,k,v)=>save(rows.map((r,j)=>j===i?{...r,[k]:v}:r));
+  return h('div',{className:'recruitment-members-editor'},
+   ...rows.map((r,i)=>h('div',{className:'recruitment-member-input-row',key:i},
+    h('select',{value:r.role,'aria-label':'参加区分 '+(i+1),onChange:e=>edit(i,'role',e.target.value)},h('option',{value:''},'—'),h('option',{value:'KP'},'KP'),h('option',{value:'PL'},'PL')),
+    h('input',{type:'text',value:r.name,placeholder:'名前','aria-label':'名前 '+(i+1),onChange:e=>edit(i,'name',e.target.value)}),
+    h('input',{type:'text',inputMode:'url',value:r.url,placeholder:'リンク（任意）','aria-label':'リンク '+(i+1),onChange:e=>edit(i,'url',e.target.value)}),
+    h('button',{type:'button','aria-label':'メンバー '+(i+1)+' を削除',onClick:()=>save(rows.filter((_,j)=>j!==i))},'×'))),
+   h('button',{type:'button',className:'recruitment-member-add',onClick:()=>save([...rows,{role:'PL',name:'',url:''}])},'＋ メンバーを追加'));
+ }
+}
+window.CMS.registerWidget('recruitment_members',Members);
+
 class Deadline extends R.Component{render(){return renderDeadline(this.props)}}
 window.CMS.registerWidget('recruitment_date',Deadline);
 window.CMS.registerWidget('recruitment_choice',Choice);
