@@ -3,7 +3,23 @@
   "role": "PL募集",
   "status": "募集中",
   "people": "2人",
-  "confirmed_members": "KP：かがり／PL：HO1おしるこ、HO3朝霧",
+  "confirmed_members": [
+    {
+      "role": "KP",
+      "name": "かがり",
+      "url": "https://x.com/kagari6_jirai"
+    },
+    {
+      "role": "PL",
+      "name": "HO1おしるこ",
+      "url": "https://x.com/oshiruko1006"
+    },
+    {
+      "role": "PL",
+      "name": "HO3朝霧",
+      "url": "https://x.com/Ayamenooya"
+    }
+  ],
   "schedule": "2027年4月2日、2027年4月5日、2027年4月7日、2027年4月10日、2027年4月12日、2027年4月14日、2027年4月17日、2027年4月19日、2027年4月21日、2027年4月23日、2027年4月26日、2027年5月6日、2027年5月8日、2027年5月10日、2027年5月12日、2027年5月14日",
   "format": "ボイスセッション",
   "system": "CoC6版",
