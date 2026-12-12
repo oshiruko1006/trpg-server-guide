@@ -114,3 +114,19 @@ header {
   header nav a span {font-size:clamp(9px,2.8vw,11px)!important;letter-spacing:0!important;}
   header nav a small {font-size:clamp(8px,2.3vw,9px)!important;}
 }
+
+/* Match Oshiruko's Room menu typography while keeping the church theme. */
+header nav a span{font:400 10px/1.35 Georgia,'Noto Serif JP',serif;letter-spacing:.055em;color:var(--theme-fg-587a6b,#63877a)}
+header nav a small{font:500 14px/1.45 'Noto Serif JP','Yu Mincho','Hiragino Mincho ProN',serif;letter-spacing:0;color:var(--theme-fg-58483f,#58483f);opacity:1;margin-top:2px}
+body[data-page="home"] header nav a[href="/"] small,
+body[data-page="character"] header nav a[href="/character.html"] small,
+body[data-page="request"] header nav a[href="/request.html"] small,
+body[data-page="scenario"] header nav a[href="/scenario/"] small,
+body[data-page="scenarios"] header nav a[href="/scenario/"] small,
+body[data-page="list"] header nav a[href="/scenario/"] small,
+body[data-page="detail"] header nav a[href="/scenario/"] small{color:var(--theme-fg-426d60,#426d60)}
+@media(max-width:600px){
+ header nav a span{font-size:clamp(7px,2.1vw,9px)!important;letter-spacing:0!important}
+ header nav a small{font-size:clamp(9px,2.65vw,12px)!important;white-space:nowrap}
+ header nav a{padding-inline:2px!important;min-width:0}
+}
