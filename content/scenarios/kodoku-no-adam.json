@@ -1,17 +1,6 @@
 {
   "title": "孤独のアダム",
   "reading": "こどくのあだむ",
-  "trailers": [
-    {
-      "image": "/assets/images/kodoku-no-adam-1.webp"
-    },
-    {
-      "image": "/assets/images/kodoku-no-adam-2.webp"
-    },
-    {
-      "image": "/assets/images/kodoku-no-adam-3.webp"
-    }
-  ],
   "system": "CoC6版",
   "setting": "現代日本",
   "secret_ho": "あり",
@@ -39,5 +28,10 @@
     }
   ],
   "published": true,
-  "age_rating": "全年齢"
+  "age_rating": "全年齢",
+  "trailer_batch": [
+    "/assets/images/kodoku-no-adam-1.webp",
+    "/assets/images/kodoku-no-adam-2.webp",
+    "/assets/images/kodoku-no-adam-3.webp"
+  ]
 }
