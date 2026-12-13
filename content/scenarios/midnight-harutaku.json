@@ -46,5 +46,12 @@
       "body": "※『〇〇したい人向け』の部分はあくまで主観でしかないため、そぐわないキャラメイクで遊ぶこともできる。秘匿ハンドアウト内容の解釈や、それを受けてどのようなキャラクターにするかなどは自由に設定して良い。\n※HO1HO2は1年生の頃から既知関係にある同級生である。どの程度の友好関係にするかはPL同士が自由に決定して良い。\nHO3はシナリオ開始時点で転校してくる転校生であり、HO4はHO1HO2HO3たちのクラスを受け持つ担任の先生である。どの教科を担当しているかはHO4のPLが自由に決定できる。"
     }
   ],
-  "published": true
+  "published": true,
+  "trailer_batch": [
+    "/assets/images/midnight-harutaku-1.webp",
+    "/assets/images/midnight-harutaku-2.webp",
+    "/assets/images/midnight-harutaku-3.webp",
+    "/assets/images/midnight-harutaku-4.webp"
+  ],
+  "author": "臓器売買"
 }
