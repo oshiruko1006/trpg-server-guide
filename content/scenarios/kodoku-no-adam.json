@@ -1,12 +1,20 @@
 {
   "title": "孤独のアダム",
   "reading": "こどくのあだむ",
+  "trailer_batch": [
+    "/assets/images/kodoku-no-adam-1.webp",
+    "/assets/images/kodoku-no-adam-2.webp",
+    "/assets/images/kodoku-no-adam-3.webp"
+  ],
   "system": "CoC6版",
+  "age_rating": "全年齢",
   "setting": "現代日本",
+  "character_policy": "新規限定",
   "secret_ho": "あり",
   "players": "3PL",
   "duration": "短編",
   "duration_display": "4〜6時間",
+  "preparation_status": "所持・未読",
   "recommended_skills": "探索・戦闘技能",
   "tags": [
     "和風",
@@ -27,11 +35,5 @@
       "body": "君は、×××を知っている。"
     }
   ],
-  "published": true,
-  "age_rating": "全年齢",
-  "trailer_batch": [
-    "/assets/images/kodoku-no-adam-1.webp",
-    "/assets/images/kodoku-no-adam-2.webp",
-    "/assets/images/kodoku-no-adam-3.webp"
-  ]
+  "published": true
 }
