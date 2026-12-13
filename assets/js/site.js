@@ -103,7 +103,7 @@ document.addEventListener('click', event => {
   button.setAttribute('aria-expanded', String(open));
   card.classList.toggle('is-open',open);
 });
-const tagAliases = {'戦闘あり':'戦闘有','謎解き':'謎解き有','PvP可能':'PvP'};
+const tagAliases = {'グロ':'グロゴア','戦闘あり':'戦闘有','謎解き':'謎解き有','PvP可能':'PvP'};
 // 表示順：探索者条件 → HO・PvP → 形式 → ロスト率 → 手動タグ。
 const lossTagMap = {'低':['低ロス'],'低〜中':['低ロス','中ロス'],'中':['中ロス'],'中〜高':['中ロス','高ロス'],'高':['高ロス']};
 const derivedTags = s => [

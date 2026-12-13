@@ -7,7 +7,7 @@
     ['プレイ傾向', ['探索中心','戦闘有','謎解き有','選択重視','ダイス勝負有','協力型','NPC交流多め']],
     ['世界観', ['和風','ファンタジー','SF']],
     ['バトル・演出', ['王道バトル','スタイリッシュ','異能バトル','ヒロイック']],
-    ['ジャンル', ['ホラー','エモ','エロ','エログロ','グロ','インモラル','近親相姦','バディ','うちよそ','NTR','SAN値回復','ロスト救済','恋愛','サスペンス','ミステリー','サイコホラー','因習村','コメディ']]
+    ['ジャンル', ['ホラー','エモ','エロ','エログロ','グロゴア','インモラル','近親相姦','バディ','うちよそ','NTR','SAN値回復','ロスト救済','恋愛','サスペンス','ミステリー','サイコホラー','因習村','コメディ']]
   ];
   const managedTags = new Set([
     '低ロス','中ロス','高ロス','クローズド','シティ','半クローズド',
@@ -16,7 +16,7 @@
   const ReactAPI = window.React;
   if (!window.CMS || !ReactAPI) { console.error('Decap CMS tags widget: React/CMS unavailable'); return; }
   const h = ReactAPI.createElement;
-  const aliases = {'戦闘あり':'戦闘有','謎解き':'謎解き有','PvP可能':'PvP有'};
+  const aliases = {'グロ':'グロゴア','戦闘あり':'戦闘有','謎解き':'謎解き有','PvP可能':'PvP有'};
   const normalize = value => {
     const input = value && typeof value.toJS === 'function' ? value.toJS() : value;
     return [...new Set((Array.isArray(input) ? input : []).map(x =>
@@ -26,7 +26,7 @@
     constructor(props) { super(props); this.state = {custom:''}; this.add = this.add.bind(this); }
     update(tags) { this.props.onChange(tags); }
     toggle(tag) { const tags=normalize(this.props.value); this.update(tags.includes(tag) ? tags.filter(t=>t!==tag) : [...tags,tag]); }
-    add() { const tag=this.state.custom.trim(); if(!tag)return; const tags=normalize(this.props.value); if(!tags.includes(tag))this.update([...tags,tag]); this.setState({custom:''}); }
+    add() { const raw=this.state.custom.trim(); const tag=aliases[raw]||raw; if(!tag)return; const tags=normalize(this.props.value); if(!tags.includes(tag))this.update([...tags,tag]); this.setState({custom:''}); }
     render() {
       const selected=normalize(this.props.value);
       return h('div',{className:'vanilla-tags-widget'},
