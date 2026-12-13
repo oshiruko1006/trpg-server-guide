@@ -1,6 +1,7 @@
 {
-  "title": "スペクトラム",
-  "players": "タイマン",
+  "title": "スペクト・ラム",
+  "players": "2PL",
+  "players_display": "タイマン or 2PL",
   "published": true,
   "preparation_status": "準備完了",
   "kp_experienced": true,
