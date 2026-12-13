@@ -1,0 +1,42 @@
+{
+  "title": "孤独のアダム",
+  "reading": "こどくのあだむ",
+  "trailers": [
+    {
+      "image": "/assets/images/kodoku-no-adam-1.webp"
+    },
+    {
+      "image": "/assets/images/kodoku-no-adam-2.webp"
+    },
+    {
+      "image": "/assets/images/kodoku-no-adam-3.webp"
+    }
+  ],
+  "system": "CoC6版",
+  "setting": "現代日本",
+  "secret_ho": "あり",
+  "players": "3PL",
+  "duration": "短編",
+  "duration_display": "4〜6時間程度（長くて8時間）",
+  "recommended_skills": "探索・戦闘技能",
+  "tags": [
+    "和風",
+    "ホラー"
+  ],
+  "overview": "怖いんだ、あいつが来るから。\n怖いんだ、声が聞こえるから。\n怖いんだ、あの日消えてから。\nめくるめく輪廻が断ち切られる時、我々は知るのだ。\nその本当の意味を。",
+  "handouts": [
+    {
+      "title": "HO1：純真無垢な君",
+      "body": "君は、×××と一緒だった。"
+    },
+    {
+      "title": "HO2：画竜点睛は君",
+      "body": "君は、×××に託された。"
+    },
+    {
+      "title": "HO3：怪力乱心は誰",
+      "body": "君は、×××を知っている。"
+    }
+  ],
+  "published": true
+}
