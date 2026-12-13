@@ -1,0 +1,44 @@
+{
+  "title": "Grim Grinning Ghost",
+  "reading": "ぐりむぐりにんぐごーすと／ぐりご",
+  "trailer_batch": [
+    "/assets/images/grim-grinning-ghost-1.webp",
+    "/assets/images/grim-grinning-ghost-2.webp",
+    "/assets/images/grim-grinning-ghost-3.webp",
+    "/assets/images/grim-grinning-ghost-4.webp"
+  ],
+  "system": "CoC6版",
+  "age_rating": "全年齢",
+  "setting": "1917年・アメリカ",
+  "character_policy": "新規限定",
+  "secret_ho": "あり",
+  "pvp": "可能性あり",
+  "players": "3PL",
+  "players_display": "3PL固定",
+  "duration": "中編",
+  "duration_display": "8〜10時間",
+  "preparation_status": "所持・未読",
+  "scenario_type": "クローズド",
+  "loss_rate": "中〜高",
+  "recommended_skills": "探索系技能",
+  "tags": [
+    "ホラー"
+  ],
+  "overview": "扉一つ無い部屋で身の毛もよだつ不気味な響きが館の中に広がる。\n蝋燭の炎が 風も無いのに揺れ動く。\nほら、そこにもここにも亡霊達が…\n諸君の恐れおののく姿を見て、彼らは喜びの笑みを浮かべているのだ。\n\n紳士ならびに淑女の諸君、ホーンテッドマンションへようこそ。\n\n**※ホーンテッドマンションおよびクトゥルフ神話の独自解釈・大幅改変。**\n\nかの館を一度でも訪れたことがある方も、あるいはそうでない方も。\n\n略称は「グリゴ」\n\n※CoC7版への改変可。",
+  "handouts": [
+    {
+      "title": "HO1：探偵",
+      "body": "あなたは探偵だ。"
+    },
+    {
+      "title": "HO2：執事／メイド",
+      "body": "あなたは執事/メイドだ。"
+    },
+    {
+      "title": "HO3：花嫁",
+      "body": "あなたは花嫁だ。"
+    }
+  ],
+  "cautions": "**※本作品はクトゥルフ神話TRPGおよびアトラクションの二次創作です。実在の企業・団体・人物・施設等、及び想起されるオリジナルや創作物とは一切関係ありません。**",
+  "published": true
+}
