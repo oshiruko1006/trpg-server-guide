@@ -1,0 +1,55 @@
+{
+  "title": "IOOH",
+  "reading": "わんおーおーえいち",
+  "author": "竹ノ飯店",
+  "trailer_batch": [
+    "/assets/images/iooh-cover.webp",
+    "/assets/images/iooh-overview.webp",
+    "/assets/images/iooh-recommendations.webp",
+    "/assets/images/iooh-quote.webp"
+  ],
+  "system": "CoC6版",
+  "age_rating": "全年齢",
+  "setting": "2025年、宇宙船",
+  "character_policy": "どちらも可",
+  "players": "1PL",
+  "duration": "中編",
+  "duration_display": "5〜6時間",
+  "scenario_type": "クローズド",
+  "loss_rate": "低",
+  "loss_rate_note": "ルートにより高",
+  "aftereffects": "なし",
+  "recommended_skills": "なし",
+  "tags": [
+    "RP中心",
+    "探索中心",
+    "NPC交流多め",
+    "エモ",
+    "恋愛",
+    "SF"
+  ],
+  "summary": "ここで百年、貴方を待っていた。\n\nこれは、貴方と彼女の100時間。\nロマンティックな舟旅を。\n\n目が覚めると、あなたは宇宙船の中にいた。\n\n「“百年待っていて”とあなたが云ったのよ？」",
+  "overview": "宇宙船で目覚めた探索者が、NPCとの交流を深めながら100年前の事件の真相を追うソロシナリオです。RPと探索に重きを置いています。\n\nSAN値50以上推奨。『マレウス・モンストロルム』を参照します。基本ルールブックがあれば遊べます。",
+  "cautions": "夏目漱石『夢十夜』のオマージュです。ロマンスを軸にしたソロシナリオで、うちよそとして遊ぶこともできます。\n\n思考実験のような雰囲気があり、探索者がクトゥルフ神話にどんな感情を抱き、どう関わるかを掘り下げられます。",
+  "extra_sections": [
+    {
+      "heading": "こんな探索者におすすめ",
+      "body": "- どこか孤独を感じている\n- 人の心がある\n- 誰かを待っている、待たせている\n- 宇宙や歴史が好き\n- 何かを作っている\n\n当てはまる条件がなくても、参加させたい探索者で遊べます。"
+    },
+    {
+      "heading": "こんなPLにおすすめ",
+      "body": "- 宇宙船の寂しげな空気を味わいたい\n- 『夢十夜』が好き\n- NPCとの交流を楽しみたい\n- 探索者を掘り下げたい\n- 100年前の事件を調査したい"
+    },
+    {
+      "heading": "こんなKPにおすすめ",
+      "body": "- 探索者ごとの考え方の違いを見たい\n- クトゥルフ神話に触れた探索者の反応を見たい\n- 「彼女」を作り、RPを楽しみたい\n\nNPCはKPが作成できます。探索者が強く望む場合、難易度はかなり高いものの、NPCの持ち帰りも可能です。"
+    }
+  ],
+  "external_links": [
+    {
+      "label": "BOOTH",
+      "url": "https://booth.pm/ja/items/6727305"
+    }
+  ],
+  "published": true
+}
