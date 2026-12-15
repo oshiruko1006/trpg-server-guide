@@ -1,30 +1,36 @@
 {
   "title": "navigator",
-  "players": "1PL",
-  "published": true,
-  "preparation_status": "準備完了",
-  "kp_experienced": true,
-  "system": "CoC6版",
   "reading": "なびげーたー",
-  "duration": "短編",
-  "age_rating": "全年齢",
-  "character_policy": "どちらも可",
-  "author": "candela",
   "trailer_batch": [
     "/assets/images/navigator-trailer.webp"
   ],
+  "author": "candela",
+  "system": "CoC6版",
+  "age_rating": "全年齢",
+  "character_policy": "どちらも可",
+  "players": "1PL",
+  "duration": "短編",
   "duration_display": "2〜3時間",
+  "preparation_status": "準備完了",
+  "kp_experienced": true,
   "loss_rate": "低",
   "recommended_skills": "目星、聞き耳、戦闘技能（回避含む）",
   "tags": [
-    "サスペンス"
+    "サスペンス",
+    "クラシック",
+    "かっこいい",
+    "探索中心",
+    "戦闘有",
+    "NPC交流多め",
+    "バディ"
   ],
   "overview": "爆発。陰謀。権力。闇。\n\n途方もないほどの大きな敵が、\n正義を貫くあなたの前へと立ち塞がる。\n\n孤立無援のあなたをサポートするのは、\n悪名高きウィザード級のハッカーの――“D”だ。\n\n『よぉ、正義の味方のお巡りさん』\n『さっきからあんた、尾けられてるの気付いてた？』\n\nあなたは犯罪者であるDの〈声〉を頼りに、\n事件を解決することが出来るのか。",
+  "cautions": "- 〈戦闘技能〉は〈拳銃〉を前提としていますが、改変可能です。\n- 〈コンピューター〉技能を持っていない方が自然に楽しめます。",
   "extra_sections": [
     {
       "heading": "探索者条件",
       "body": "探索者は警察官であることが必須です。刑事であることが望ましいですが、必須ではありません。"
     }
   ],
-  "cautions": "- 〈戦闘技能〉は〈拳銃〉を前提としていますが、改変可能です。\n- 〈コンピューター〉技能を持っていない方が自然に楽しめます。"
+  "published": true
 }
