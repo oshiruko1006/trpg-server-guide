@@ -1,12 +1,19 @@
 {
   "title": "遺骨継承",
+  "reading": "いこつけいしょう",
+  "system": "CoC6版",
+  "age_rating": "全年齢",
+  "character_policy": "新規限定",
   "players": "タイマン",
-  "published": true,
+  "duration": "短編",
   "preparation_status": "準備完了",
   "kp_experienced": true,
-  "system": "CoC6版",
-  "reading": "いこつけいしょう",
-  "duration": "短編",
-  "age_rating": "全年齢",
-  "character_policy": "新規限定"
+  "tags": [
+    "RP中心",
+    "シリアス",
+    "選択重視",
+    "うちよそ",
+    "インモラル"
+  ],
+  "published": true
 }
