@@ -1,26 +1,29 @@
 {
   "title": "ゆらめく魔法市",
-  "players": "1PL",
-  "published": true,
-  "preparation_status": "準備完了",
-  "kp_experienced": true,
-  "system": "CoC6版",
   "reading": "ゆらめくまほういち",
-  "duration": "短編",
-  "age_rating": "全年齢",
-  "character_policy": "新規限定",
-  "duration_display": "3時間前後",
-  "setting": "異世界",
-  "character_policy_display": "原則、新規限定",
-  "tags": [
-    "ファンタジー"
-  ],
-  "overview": "ようこそ、ここは人ならざるものが商うところ。\n奇跡に災い、なんでもござれ。\n夢にゆらめく魔法市。\n\n{{small:※魔法の道具を創る、異世界ファンタジーシナリオです。}}",
-  "cautions": "KP・PLともに、次の点をご了承のうえで遊んでください。\n\n- クトゥルフ神話の世界観から大きく逸脱しています。\n- 謎解き要素は薄いものの、情報量が多く、PLが考える時間が長くなります。\n- 探索者に、PLの意図しない設定が付与される可能性があります。\n- 原則として新規作成の探索者に限ります。通過後は、継続探索者として使うことが難しくなる場合があります。",
   "trailer_batch": [
     "/assets/images/yurameku-mahouichi-01.webp",
     "/assets/images/yurameku-mahouichi-02.webp",
     "/assets/images/yurameku-mahouichi-03.webp",
     "/assets/images/yurameku-mahouichi-04.webp"
-  ]
+  ],
+  "system": "CoC6版",
+  "age_rating": "全年齢",
+  "setting": "異世界",
+  "character_policy": "新規限定",
+  "character_policy_display": "",
+  "players": "1PL",
+  "duration": "短編",
+  "duration_display": "3時間前後",
+  "preparation_status": "準備完了",
+  "kp_experienced": true,
+  "tags": [
+    "ファンタジー",
+    "探索中心",
+    "NPC交流多め",
+    "可愛い"
+  ],
+  "overview": "ようこそ、ここは人ならざるものが商うところ。\n奇跡に災い、なんでもござれ。\n夢にゆらめく魔法市。\n\n{{small:※魔法の道具を創る、異世界ファンタジーシナリオです。}}",
+  "cautions": "KP・PLともに、次の点をご了承のうえで遊んでください。\n\n- クトゥルフ神話の世界観から大きく逸脱しています。\n- 謎解き要素は薄いものの、情報量が多く、PLが考える時間が長くなります。\n- 探索者に、PLの意図しない設定が付与される可能性があります。\n- 原則として新規作成の探索者に限ります。通過後は、継続探索者として使うことが難しくなる場合があります。",
+  "published": true
 }
