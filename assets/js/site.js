@@ -257,11 +257,14 @@ fetch(urls[page]).then(r=>{if(!r.ok)throw Error('load');return r.json();}).then(
     const closeTags=()=>{query.focus();panel.hidden=true;};
     query.addEventListener('focus',openTags);
     query.addEventListener('click',openTags);
+    const hideTags=()=>{panel.hidden=true;};
+    query.addEventListener('input',hideTags);
+    query.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.isComposing&&e.keyCode!==229)hideTags();});
     document.getElementById('close-tags').addEventListener('click',closeTags);
     document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!panel.hidden&&e.target.closest('.scenario-keyword-wrap')){e.preventDefault();closeTags();}});
     document.querySelectorAll('.tag-choice').forEach(b=>b.addEventListener('click',()=>{const tag=availableTags[Number(b.dataset.tagIndex)];if(selectedTags.has(tag))selectedTags.delete(tag);else selectedTags.add(tag);b.setAttribute('aria-pressed',String(selectedTags.has(tag)));render();}));
     document.getElementById('clear-tags').addEventListener('click',()=>{selectedTags.clear();document.querySelectorAll('.tag-choice').forEach(b=>b.setAttribute('aria-pressed','false'));render();});
-    document.addEventListener('pointerdown',e=>{if(!e.target.closest('.scenario-keyword-wrap'))panel.hidden=true;});
+    document.addEventListener('pointerdown',e=>{if(!e.target.closest('.scenario-keyword-wrap'))hideTags();});
     let view = 'card';
     try { if(localStorage.getItem('vanilla-scenario-view')==='list') view='list'; } catch (_) {}
     let selectedPlayer='';
