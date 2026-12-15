@@ -1,19 +1,24 @@
 {
   "title": "僕",
-  "players": "1PL",
-  "published": true,
-  "age_rating": "R-18",
-  "preparation_status": "準備完了",
-  "kp_experienced": true,
-  "system": "CoC6版",
   "reading": "やつがれ",
-  "duration": "短編",
-  "character_policy": "継続限定",
-  "author": "Organtrade",
   "trailer_batch": [
     "/assets/images/yatsugare-trailer.webp"
   ],
+  "author": "Organtrade",
+  "system": "CoC6版",
+  "age_rating": "R-18",
+  "character_policy": "継続限定",
+  "players": "1PL",
+  "duration": "短編",
+  "duration_display": "2〜3時間",
+  "preparation_status": "準備完了",
+  "kp_experienced": true,
+  "tags": [
+    "描写多め",
+    "インモラル",
+    "選択重視"
+  ],
   "overview": "ひとはみな、それを飼っている。\n飼っていると、思い込んでいる。\nほんとうのことを、おしえてあげる。\n\n祝おう、共に。\n生まれてきてほんとうによかった。",
   "cautions": "### はじめに\n本シナリオはシナリオ集「君の中の僕のせいし」に収録されている「とあるシナリオ」の続編になります。\n\n- 死さえも二人を分かたない\n- 亦心\n- 私悪\n- 不完全無欠\n\nもし今この文章を読んでいるあなたがPLをしたシナリオが、この中に含まれているのであれば、本シナリオを読むことは控えてください。\n「あるシナリオはKPをしたし、あるシナリオはPLをしたよ」という方は、KPからお声がかかるまでは読まないでおいてください。",
-  "duration_display": "2〜3時間"
+  "published": true
 }
