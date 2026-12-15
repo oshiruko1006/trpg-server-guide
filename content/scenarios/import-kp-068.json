@@ -1,16 +1,24 @@
 {
   "title": "愛罠蜂",
-  "players": "2PL",
-  "published": true,
-  "preparation_status": "準備完了",
-  "kp_experienced": true,
-  "system": "CoC6版",
   "reading": "あいわなびー",
-  "kpc_allowed": true,
-  "duration": "短編",
-  "duration_display": "5～7時間",
+  "system": "CoC6版",
   "age_rating": "全年齢",
   "character_policy": "新規限定",
   "secret_ho": "あり",
-  "pvp": "可能性あり"
+  "pvp": "可能性あり",
+  "players": "2PL",
+  "kpc_allowed": true,
+  "duration": "短編",
+  "duration_display": "5～7時間",
+  "preparation_status": "準備完了",
+  "kp_experienced": true,
+  "tags": [
+    "描写多め",
+    "可愛い",
+    "探索中心",
+    "選択重視",
+    "うちよそ",
+    "RP中心"
+  ],
+  "published": true
 }
