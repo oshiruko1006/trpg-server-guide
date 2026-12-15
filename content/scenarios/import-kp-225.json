@@ -8,5 +8,31 @@
   "reading": "たんさくしゃゆーのしょうげん",
   "duration": "短編",
   "age_rating": "全年齢",
-  "character_policy": "どちらも可"
+  "character_policy": "継続限定",
+  "trailer_batch": [
+    "/assets/images/tansakusha-u-no-shougen-01.webp",
+    "/assets/images/tansakusha-u-no-shougen-02.webp",
+    "/assets/images/tansakusha-u-no-shougen-03.webp",
+    "/assets/images/tansakusha-u-no-shougen-04.webp"
+  ],
+  "duration_display": "3時間程度",
+  "kpc_allowed": true,
+  "required_skills": "交渉技能",
+  "optional_skills": "心理学、法律",
+  "tags": [
+    "ミステリー",
+    "謎解き有"
+  ],
+  "overview": "取調室を舞台にした推理シナリオ。\n\n{{small:※探索者1人に加え、NPCまたはKPCが登場します。}}",
+  "summary": "探索者のもとに、担当している事件の容疑者が捕まったとの連絡が入る。しかし容疑者は一向に容疑を否認しており、支離滅裂な発言で取り調べは難航しているらしい。\n探索者は容疑者からなぜか指名を受け、自ら取り調べを行うことになる。\n\n「やったのは俺じゃない！」\n「よく分からない化け物が殺してまわったんだ！」\n\n席について彼が発した言葉に耳を疑う。こういった怪異に、身に覚えがあるからだ。\nさて、どう事件を解決すべきだろうか。",
+  "extra_sections": [
+    {
+      "heading": "事件について",
+      "body": "ある街で起きた多々良（たたら）夫妻殺害事件。近隣住民から隣家の騒音がひどいと通報があり、警察が向かったところ、その家の住民である多々良夫妻の遺体が発見された。\n\n現場に居合わせた一人息子、多々良善（たたら ぜん）を容疑者として確保。善容疑者は容疑を一切否認しており、支離滅裂な発言で捜査は難航している。"
+    },
+    {
+      "heading": "探索者条件",
+      "body": "職業が刑事の継続探索者に限ります。怪異と呼ばれる異様な体験をし、冒涜的な存在に出会った経験がある探索者が望ましいです。"
+    }
+  ]
 }
