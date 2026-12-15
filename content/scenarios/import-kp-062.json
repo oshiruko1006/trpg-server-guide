@@ -12,5 +12,11 @@
   "age_rating": "全年齢",
   "character_policy": "新規限定",
   "secret_ho": "あり",
-  "pvp": "あり"
+  "pvp": "あり",
+  "external_links": [
+    {
+      "label": "BOOTH",
+      "url": "https://satounabe.booth.pm/items/1820116"
+    }
+  ]
 }

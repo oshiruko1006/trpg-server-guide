@@ -68,5 +68,15 @@
       "body": "12月20日ごろからシナリオ内時間軸。\n2人で冬支度をして、クリスマスマーケットに向かうところから始まる。"
     }
   ],
-  "published": true
+  "published": true,
+  "external_links": [
+    {
+      "label": "BOOTH",
+      "url": "https://booth.pm/ja/items/4496080"
+    },
+    {
+      "label": "HO診断",
+      "url": "https://kuizy.net/analysis/17016"
+    }
+  ]
 }

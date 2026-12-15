@@ -8,5 +8,11 @@
   "reading": "このあいをきみがしるころに",
   "duration": "短編",
   "age_rating": "全年齢",
-  "character_policy": "どちらも可"
+  "character_policy": "どちらも可",
+  "external_links": [
+    {
+      "label": "BOOTH",
+      "url": "https://booth.pm/ja/items/4239669"
+    }
+  ]
 }

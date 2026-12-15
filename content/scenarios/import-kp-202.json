@@ -8,5 +8,11 @@
   "reading": "うちゅう",
   "duration": "短編",
   "age_rating": "全年齢",
-  "character_policy": "どちらも可"
+  "character_policy": "どちらも可",
+  "external_links": [
+    {
+      "label": "BOOTH",
+      "url": "https://yumetarou-tomato.booth.pm/items/4281321"
+    }
+  ]
 }

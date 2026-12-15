@@ -8,5 +8,11 @@
   "reading": "よるのきしべにたち",
   "duration": "短編",
   "age_rating": "全年齢",
-  "character_policy": "新規限定"
+  "character_policy": "新規限定",
+  "external_links": [
+    {
+      "label": "BOOTH",
+      "url": "https://booth.pm/ja/items/4043908"
+    }
+  ]
 }

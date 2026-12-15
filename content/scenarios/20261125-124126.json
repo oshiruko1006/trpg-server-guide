@@ -65,5 +65,11 @@
   ],
   "preparation_status": "読了済",
   "loss_rate": "高",
-  "age_rating": "R-15"
+  "age_rating": "R-15",
+  "external_links": [
+    {
+      "label": "BOOTH",
+      "url": "https://booth.pm/ja/items/4506485"
+    }
+  ]
 }

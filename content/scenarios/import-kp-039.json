@@ -11,5 +11,11 @@
   "duration_display": "2.5時間",
   "age_rating": "全年齢",
   "character_policy": "どちらも可",
-  "pvp": "なし"
+  "pvp": "なし",
+  "external_links": [
+    {
+      "label": "BOOTH",
+      "url": "https://booth.pm/en/items/1464988"
+    }
+  ]
 }

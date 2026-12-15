@@ -56,5 +56,15 @@
     }
   ],
   "cautions": "本シナリオはPvPの可能性や、人によっては気分を害するような要素があります。\nまたHOによってはPCに大きな設定がつくものもあります。\n神話生物や呪文等に独自の解釈を含みます。\nなんでも許せる方のみ通過してください。",
-  "published": true
+  "published": true,
+  "external_links": [
+    {
+      "label": "HO診断",
+      "url": "https://kuizy.net/analysis/3129"
+    },
+    {
+      "label": "BOOTH",
+      "url": "https://booth.pm/ja/items/2907962"
+    }
+  ]
 }

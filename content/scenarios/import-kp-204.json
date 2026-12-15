@@ -33,5 +33,11 @@
       "heading": "できるかもしれないこと"
     }
   ],
-  "published": true
+  "published": true,
+  "external_links": [
+    {
+      "label": "BOOTH",
+      "url": "https://sitatrpg.booth.pm/items/3316407"
+    }
+  ]
 }

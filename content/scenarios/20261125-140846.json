@@ -77,5 +77,15 @@
   "overview": "故に我らは。",
   "preparation_status": "所持・未読",
   "loss_rate": "高",
-  "age_rating": "全年齢"
+  "age_rating": "全年齢",
+  "external_links": [
+    {
+      "label": "HO診断",
+      "url": "https://kuizy.net/analysis/26432"
+    },
+    {
+      "label": "BOOTH",
+      "url": "https://booth.pm/ja/items/9033587"
+    }
+  ]
 }

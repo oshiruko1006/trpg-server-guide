@@ -59,5 +59,11 @@
       "heading": "こんな人におすすめ"
     }
   ],
-  "pvp": "なし"
+  "pvp": "なし",
+  "external_links": [
+    {
+      "label": "BOOTH",
+      "url": "https://booth.pm/en/items/7841098"
+    }
+  ]
 }

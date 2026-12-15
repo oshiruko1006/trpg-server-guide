@@ -11,5 +11,11 @@
   "age_rating": "全年齢",
   "character_policy": "どちらも可",
   "secret_ho": "なし",
-  "pvp": "なし"
+  "pvp": "なし",
+  "external_links": [
+    {
+      "label": "BOOTH",
+      "url": "https://booth.pm/ja/items/1071516"
+    }
+  ]
 }

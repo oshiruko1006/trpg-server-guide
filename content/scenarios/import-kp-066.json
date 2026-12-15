@@ -12,5 +12,15 @@
   "age_rating": "全年齢",
   "character_policy": "新規限定",
   "secret_ho": "あり",
-  "pvp": "なし"
+  "pvp": "なし",
+  "external_links": [
+    {
+      "label": "BOOTH",
+      "url": "https://booth.pm/ja/items/3403696"
+    },
+    {
+      "label": "HO診断",
+      "url": "https://kuizy.net/analysis/10400"
+    }
+  ]
 }
