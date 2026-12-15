@@ -1,21 +1,28 @@
 {
   "title": "悪夢の続きは魔女集会にて",
-  "players": "4PL",
-  "published": true,
-  "preparation_status": "準備完了",
-  "kp_experienced": true,
-  "system": "CoC6版",
   "reading": "あくむのつづきはまじょしゅうかいにて",
-  "duration": "中編",
-  "duration_display": "9～11時間",
+  "system": "CoC6版",
   "age_rating": "全年齢",
   "character_policy": "新規限定",
   "secret_ho": "あり",
   "pvp": "なし",
+  "players": "4PL",
+  "duration": "中編",
+  "duration_display": "9～11時間",
+  "preparation_status": "準備完了",
+  "kp_experienced": true,
+  "tags": [
+    "RP中心",
+    "NPC交流多め",
+    "ファンタジー",
+    "探索中心",
+    "戦闘有"
+  ],
   "external_links": [
     {
       "label": "BOOTH",
       "url": "https://booth.pm/ja/items/8623593"
     }
-  ]
+  ],
+  "published": true
 }
