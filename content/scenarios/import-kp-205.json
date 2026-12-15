@@ -1,18 +1,22 @@
 {
   "title": "インヘイル／エクスヘイル",
-  "players": "タイマン",
-  "published": true,
-  "preparation_status": "準備完了",
-  "kp_experienced": true,
-  "system": "CoC6版",
   "reading": "いんへいる／えくすへいる",
-  "duration": "短編",
+  "system": "CoC6版",
   "age_rating": "全年齢",
   "character_policy": "どちらも可",
+  "players": "タイマン",
+  "duration": "短編",
+  "preparation_status": "準備完了",
+  "kp_experienced": true,
+  "tags": [
+    "うちよそ",
+    "RP中心"
+  ],
   "external_links": [
     {
       "label": "BOOTH",
       "url": "https://booth.pm/ja/items/5171542"
     }
-  ]
+  ],
+  "published": true
 }
