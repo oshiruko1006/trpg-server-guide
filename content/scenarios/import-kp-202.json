@@ -1,18 +1,25 @@
 {
   "title": "うちゅう！",
-  "players": "タイマン",
-  "published": true,
-  "preparation_status": "準備完了",
-  "kp_experienced": true,
-  "system": "CoC6版",
   "reading": "うちゅう",
-  "duration": "短編",
+  "system": "CoC6版",
   "age_rating": "全年齢",
   "character_policy": "どちらも可",
+  "players": "タイマン",
+  "duration": "短編",
+  "preparation_status": "準備完了",
+  "kp_experienced": true,
+  "tags": [
+    "エモ",
+    "可愛い",
+    "RP中心",
+    "うちよそ",
+    "SAN値回復"
+  ],
   "external_links": [
     {
       "label": "BOOTH",
       "url": "https://yumetarou-tomato.booth.pm/items/4281321"
     }
-  ]
+  ],
+  "published": true
 }
