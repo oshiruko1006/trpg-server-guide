@@ -1,0 +1,52 @@
+{
+  "title": "CODE：A",
+  "reading": "こーどえー",
+  "author": "ssᴋ",
+  "trailer_batch": [
+    "/assets/images/code-a-cover.webp",
+    "/assets/images/code-a-story.webp",
+    "/assets/images/code-a-handouts.webp",
+    "/assets/images/code-a-quote.webp"
+  ],
+  "system": "CoC6版",
+  "age_rating": "全年齢",
+  "setting": "現代（2025年）、北大西洋",
+  "players": "4PL",
+  "duration": "超長編",
+  "duration_display": "30時間",
+  "preparation_status": "所持・未読",
+  "scenario_type": "半クローズド",
+  "loss_rate": "中",
+  "recommended_skills": "探索技能、水泳、各HO指定技能",
+  "tags": [
+    "SF"
+  ],
+  "overview": "略称は「こどえ」。プレイ時間はRPにより変動します。",
+  "summary": "暗闇の中で、ただ光を追い求めていた\n\n北大西洋に面した水族館「ルミナ・アクアリウム」の下には、民間軍事研究施設「アビサル・ドーム」がある。この場所では、未だ解明されていない未知なる海底を開拓すべく研究・技術が集められていた。貴方達は、そこで生まれた人型深海適応体「アビサル・ユニット」であり、「NMS：深層海域観測部隊」に所属している。\n\n酷く重々しい暗闇、彼等はその暗闇を深海と呼んでいた。",
+  "cautions": "神話生物に独自の解釈・見解が含まれます。二次配布、誹謗中傷、公開の場でのネタバレはご遠慮ください。ネタバレを含む感想はふせったーやぷらいべったー等をご利用ください。\n\n付属画像は本シナリオを回す際に使用してください。本筋を外れない範囲で改変できます。",
+  "handouts": [
+    {
+      "title": "HO1：AU-SK-01",
+      "body": "あなたは、最前線に立つ存在だ。\n戦闘特化個体。高い身体能力と攻撃性能を持ち、危険区域の突破、敵対存在の排除を役割としている。\n\n【STR】18固定｜サメ・カジキ系"
+    },
+    {
+      "title": "HO2：AU-SC-01",
+      "body": "あなたは、闇の中で目を開く者だ。\n索敵および観測に特化している。光の届かない深海においても、異常の兆候をいち早く察知する。\n\n【INT】18固定｜アンコウ・深海魚系"
+    },
+    {
+      "title": "HO3：AU-AN-01",
+      "body": "あなたは、判断を下す者だ。\n部隊における分析・指揮役。収集された情報を統合し、最適な行動を選択する役割を担っている。\n\n【EDU】18固定｜タコ・イルカ系"
+    },
+    {
+      "title": "HO4：AU-AD-01",
+      "body": "あなたは、深海に最も近い存在だ。\n環境適応能力に特化している。他の個体では到達できない領域へ踏み込むことができる。\n\n【POW】18固定｜クラゲ・ナマコ系"
+    }
+  ],
+  "external_links": [
+    {
+      "label": "BOOTH",
+      "url": "https://susususususu.booth.pm/items/8294657"
+    }
+  ],
+  "published": true
+}
