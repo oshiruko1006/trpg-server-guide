@@ -1,31 +1,40 @@
 {
   "title": "海底神話都市ルルイエ",
-  "players": "1PL",
-  "published": true,
-  "preparation_status": "準備完了",
-  "kp_experienced": true,
-  "system": "CoC6版",
   "reading": "かいていしんわとしるるいえ",
-  "duration": "短編",
-  "duration_display": "6時間",
-  "age_rating": "全年齢",
-  "character_policy": "どちらも可",
   "trailer_batch": [
     "/assets/images/kaitei-shinwa-toshi-rlyeh-01.webp",
     "/assets/images/kaitei-shinwa-toshi-rlyeh-02.webp"
   ],
+  "system": "CoC6版",
+  "age_rating": "全年齢",
+  "character_policy": "どちらも可",
+  "players": "1PL",
+  "duration": "短編",
+  "duration_display": "6時間",
+  "preparation_status": "準備完了",
+  "kp_experienced": true,
+  "scenario_type": "半クローズド",
   "loss_rate": "低",
   "loss_rate_note": "ほぼなし",
   "recommended_skills": "目星、聞き耳、図書館、回避、戦闘技能",
   "tags": [
-    "戦闘有"
+    "戦闘有",
+    "RP中心",
+    "かっこいい",
+    "熱い",
+    "NPC交流多め",
+    "選択重視",
+    "ダイス勝負有",
+    "ヒロイック",
+    "バディ"
   ],
-  "overview": "なによりも大事なもの：正義の心\n\nいろんな人の探索者サーヴァントが見たいと思って作りました。\n\n{{small:※『Fate』のパロディシナリオです。}}\n{{small:※トレーラー記載のテキストセッションの目安は約12時間です。}}",
+  "overview": "なによりも大事なもの：正義の心\n\n{{small:※『Fate』のパロディシナリオです。}}\n{{small:※トレーラー記載のテキストセッションの目安は約12時間です。}}",
+  "cautions": "神話生物・呪文の独自解釈や、ご都合主義の設定が含まれます。",
   "extra_sections": [
     {
       "heading": "探索者について",
       "body": "新規・継続どちらでもプレイできます。ただし、継続の場合は、すでに他の探索者とペアになっている探索者は非推奨です。"
     }
   ],
-  "cautions": "神話生物・呪文の独自解釈や、ご都合主義の設定が含まれます。"
+  "published": true
 }
