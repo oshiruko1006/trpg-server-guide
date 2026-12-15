@@ -1,12 +1,20 @@
 {
   "title": "愛執啼くは閑古鳥、色は思案の外にあり",
-  "players": "タイマン",
-  "published": true,
+  "reading": "あいしゅうなくはかんこどり、いろはしあんのほかにあり",
+  "system": "CoC6版",
   "age_rating": "R-18",
+  "character_policy": "どちらも可",
+  "players": "タイマン",
+  "duration": "短編",
   "preparation_status": "準備完了",
   "kp_experienced": true,
-  "system": "CoC6版",
-  "reading": "あいしゅうなくはかんこどり、いろはしあんのほかにあり",
-  "duration": "短編",
-  "character_policy": "どちらも可"
+  "tags": [
+    "RP中心",
+    "シリアス",
+    "うちよそ",
+    "エロ",
+    "NTR",
+    "探索中心"
+  ],
+  "published": true
 }
