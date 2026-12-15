@@ -1,12 +1,20 @@
 {
   "title": "肝胆不相照",
-  "players": "タイマン",
-  "published": true,
+  "reading": "かんたんあいてらさず",
+  "system": "CoC6版",
   "age_rating": "R-18",
+  "character_policy": "どちらも可",
+  "players": "タイマン",
+  "duration": "短編",
   "preparation_status": "準備完了",
   "kp_experienced": true,
-  "system": "CoC6版",
-  "reading": "かんたんあいてらさず",
-  "duration": "短編",
-  "character_policy": "どちらも可"
+  "tags": [
+    "ホラー",
+    "うちよそ",
+    "バディ",
+    "グロゴア",
+    "戦闘有",
+    "探索中心"
+  ],
+  "published": true
 }
