@@ -1,22 +1,32 @@
 {
   "title": "ツインレイの悲劇",
-  "players": "2PL",
-  "published": true,
-  "preparation_status": "準備完了",
-  "kp_experienced": true,
-  "system": "CoC6版",
   "reading": "ついんれいのひげき",
-  "kpc_allowed": true,
-  "duration": "中編",
-  "duration_display": "12～15時間",
+  "system": "CoC6版",
   "age_rating": "全年齢",
   "character_policy": "新規限定",
   "secret_ho": "あり",
   "pvp": "可能性あり",
+  "players": "2PL",
+  "kpc_allowed": true,
+  "duration": "中編",
+  "duration_display": "12～15時間",
+  "preparation_status": "準備完了",
+  "kp_experienced": true,
+  "tags": [
+    "RP中心",
+    "NPC交流多め",
+    "キャンペーン",
+    "選択重視",
+    "ダイス勝負有",
+    "戦闘有",
+    "探索中心",
+    "バディ"
+  ],
   "external_links": [
     {
       "label": "BOOTH",
       "url": "https://booth.pm/ja/items/3285529"
     }
-  ]
+  ],
+  "published": true
 }
