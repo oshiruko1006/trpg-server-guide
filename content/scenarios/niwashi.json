@@ -11,7 +11,7 @@
   "players": "4PL",
   "duration": "中編",
   "duration_display": "6〜7時間",
-  "preparation_status": "所持・未読",
+  "preparation_status": "準備完了",
   "scenario_type": "シティ",
   "recommended_skills": "戦闘技能、目星、拳銃",
   "optional_skills": "聞き耳、精神分析",
@@ -56,5 +56,6 @@
       "url": "https://www.pixiv.net/novel/show.php?id=9232553"
     }
   ],
-  "published": true
+  "published": true,
+  "kp_experienced": true
 }
