@@ -238,6 +238,11 @@ collections:
     - 継続限定
     - どちらも可
     - 指定なし
+  - label: 新規・継続（詳細ページ表示用）
+    name: character_policy_display
+    widget: string
+    required: false
+    hint: 例：継続向き。空欄の場合は上の選択値を表示します。検索・自動タグには影響しません。
   - label: 秘匿HO
     name: secret_ho
     widget: select

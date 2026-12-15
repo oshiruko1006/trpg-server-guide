@@ -85,7 +85,7 @@ for f in sorted((root / 'content/scenarios').glob('*.json')):
   <a href="https://taku-calendar.vercel.app/u/oshiruko1006" target="_blank" rel="noopener noreferrer"><span>CALENDAR</span><small>卓予定</small></a>
   <a href="/scenario/"><span>SCENARIO</span><small>回せるシナリオ</small></a>
 </nav>
-</header><main id="content"><p>読み込み中…</p></main><footer>聖バニラ教会</footer><script src="/assets/js/site.js?v=scenario-images-1" defer></script></body></html>''', encoding='utf-8')
+</header><main id="content"><p>読み込み中…</p></main><footer>聖バニラ教会</footer><script src="/assets/js/site.js?v=scenario-character-policy-display" defer></script></body></html>''', encoding='utf-8')
 (out / 'data/scenarios.json').write_text(json.dumps(items, ensure_ascii=False, indent=2), encoding='utf-8')
 print(f'Built {out}; published scenarios: {len(items)}; hidden scenarios excluded: {len(list((root / "content/scenarios").glob("*.json"))) - len(items)}')
 
