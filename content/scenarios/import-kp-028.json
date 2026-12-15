@@ -1,22 +1,33 @@
 {
   "title": "WAKUWAKURANRAN",
-  "players": "2PL",
-  "published": true,
-  "preparation_status": "準備完了",
-  "kp_experienced": true,
-  "system": "CoC6版",
   "reading": "わくわくらんらん",
-  "kpc_allowed": true,
-  "duration": "中編",
-  "duration_display": "6～10時間",
+  "system": "CoC6版",
   "age_rating": "全年齢",
   "character_policy": "新規限定",
   "secret_ho": "あり",
   "pvp": "なし",
+  "players": "2PL",
+  "kpc_allowed": true,
+  "duration": "中編",
+  "duration_display": "6～10時間",
+  "preparation_status": "準備完了",
+  "kp_experienced": true,
+  "tags": [
+    "NPC交流多め",
+    "可愛い",
+    "青春",
+    "RP中心",
+    "戦闘有",
+    "選択重視",
+    "うちよそ",
+    "恋愛",
+    "コメディ"
+  ],
   "external_links": [
     {
       "label": "BOOTH",
       "url": "https://booth.pm/ja/items/6016696"
     }
-  ]
+  ],
+  "published": true
 }
