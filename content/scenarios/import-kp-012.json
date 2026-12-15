@@ -11,5 +11,46 @@
   "age_rating": "全年齢",
   "character_policy": "新規限定",
   "secret_ho": "あり",
-  "pvp": "可能性あり"
+  "pvp": "可能性あり",
+  "author": "アキエ（ねこずし卓）",
+  "trailer_batch": [
+    "/assets/images/soap-school-cover.webp",
+    "/assets/images/soap-school-handouts.webp",
+    "/assets/images/soap-school-cautions.webp"
+  ],
+  "setting": "現代日本（2020年頃）",
+  "players_display": "4PL固定",
+  "recommended_skills": "目星、図書館、聞き耳、精神分析、戦闘技能（回避を含む）、応急手当や医学など耐久力を回復する技能",
+  "aftereffects": "可能性あり",
+  "aftereffects_note": "エンディングによって探索者の設定に影響する場合あり",
+  "tags": [
+    "探索中心"
+  ],
+  "overview": "探索者は全員、中学校の教員です。各HOに技能ボーナスがあります。日常描写は少なめで、探索やイベントを中心に進行します。",
+  "summary": "生徒が自殺しました。",
+  "handouts": [
+    {
+      "title": "HO1：先生からの視線は冷たい",
+      "body": "他HOと被らなければ、担当教科はなんでも構わない。"
+    },
+    {
+      "title": "HO2：先生が笑顔を絶やさない",
+      "body": "体育教師。HOの中で年齢が一番若い。"
+    },
+    {
+      "title": "HO3：先生は優しく話してくれる",
+      "body": "保健室にいる養護教諭。"
+    },
+    {
+      "title": "HO4：先生って何考えてるの",
+      "body": "美術教師で、変な趣味を持っている。趣味は他HOに知られていても構わない。"
+    }
+  ],
+  "cautions": "後味の悪い展開があり、15歳以下のプレイは非推奨です。導入に生徒の自殺が描かれ、いじめなどセンシティブな要素を含みます。秘匿HOによってPCの設定が指定される場合があります。\n\nHOを選ぶ前に必ずKPからヒアリングを受け、苦手な要素は事前に申告してください。秘匿HOの内容は、PL自身の判断、NPC、描写などを通じて明らかになる場合があります。開示される範囲はHOによって異なります。\n\nRPによって口論や物理的な攻撃などのPvPが発生する場合があります。ゲームとして楽しめるKP・PLでのプレイを強く推奨します。参加を迷う場合は、シナリオを知っている信頼できる人に相談してください。",
+  "external_links": [
+    {
+      "label": "BOOTH",
+      "url": "https://akitako.booth.pm/items/2108125"
+    }
+  ]
 }
