@@ -1,18 +1,26 @@
 {
   "title": "あしの下でねむる",
-  "players": "タイマン",
-  "published": true,
-  "preparation_status": "準備完了",
-  "kp_experienced": true,
-  "system": "CoC6版",
   "reading": "あしのしたでねむる",
-  "duration": "短編",
+  "system": "CoC6版",
   "age_rating": "全年齢",
   "character_policy": "どちらも可",
+  "players": "タイマン",
+  "duration": "短編",
+  "preparation_status": "準備完了",
+  "kp_experienced": true,
+  "tags": [
+    "RP中心",
+    "シリアス",
+    "選択重視",
+    "探索中心",
+    "うちよそ",
+    "インモラル"
+  ],
   "external_links": [
     {
       "label": "BOOTH",
       "url": "https://booth.pm/ja/items/2794208"
     }
-  ]
+  ],
+  "published": true
 }
