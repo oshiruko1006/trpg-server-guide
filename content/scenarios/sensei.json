@@ -1,0 +1,38 @@
+{
+  "title": "先生",
+  "reading": "せんせい",
+  "trailer_batch": [
+    "/assets/images/sensei-trailer-01.webp",
+    "/assets/images/sensei-trailer-02.webp",
+    "/assets/images/sensei-trailer-03.webp"
+  ],
+  "system": "CoC6版",
+  "age_rating": "R-18",
+  "setting": "畝守町",
+  "character_policy": "どちらも可",
+  "character_policy_display": "新規推奨",
+  "preparation_status": "所持・未読",
+  "loss_rate": "その他",
+  "loss_rate_custom": "極高",
+  "aftereffects": "あり",
+  "recommended_skills": "「先生」に必要だと思われる技能、目星、聞き耳、図書館",
+  "tags": [
+    "ホラー",
+    "インモラル",
+    "グロゴア"
+  ],
+  "overview": "{{small:※形式：シティ？（原文表記）}}",
+  "summary": "あなたは「畝守町」に存在する高校の教師だ。\nあなたが受け持っているクラスにはいじめが横行している。\nいじめの対象になっているのは「愛那 千歳」という女子生徒だ。\nあなたは彼女にとても親身に接している。\n彼女はあなたをとてもよく慕っている。\n\nあなたは彼女を守らなければいけない\nあなたは彼女に親しくしなくてはいけない\nだって今日もあの子が保健室で待っているのだから",
+  "extra_sections": [
+    {
+      "heading": "探索者条件",
+      "body": "高校教師限定です。新規を推奨します。継続探索者でも参加できますが、推奨はされません。うちよそ関係を持っている探索者は非推奨です。"
+    },
+    {
+      "heading": "こんな人におすすめ",
+      "body": "- 探索者が理不尽な目に遭う展開を楽しめる人。\n- 何が起こっても受け入れられる人。"
+    }
+  ],
+  "cautions": "インモラル、R-18・R-18G描写、理不尽な展開など、幅広い地雷要素を含みます。",
+  "published": true
+}
