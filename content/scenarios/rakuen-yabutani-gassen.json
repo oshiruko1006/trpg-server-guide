@@ -1,0 +1,37 @@
+{
+  "title": "楽園薮谷合戦",
+  "reading": "らくえんやぶたにがっせん",
+  "trailer_batch": [
+    "/assets/images/rakuen-yabutani-gassen-01.webp",
+    "/assets/images/rakuen-yabutani-gassen-02.webp"
+  ],
+  "system": "CoC6版",
+  "age_rating": "R-18",
+  "setting": "時代不問",
+  "players": "1PL",
+  "duration": "短編",
+  "duration_display": "3時間〜",
+  "preparation_status": "所持・未読",
+  "scenario_type": "クローズド",
+  "loss_rate": "不明",
+  "aftereffects": "その他",
+  "aftereffects_custom": "低",
+  "recommended_skills": "基本探索、知識、歴史",
+  "tags": [
+    "グロゴア",
+    "エロ"
+  ],
+  "overview": "サァサ　皆様お立ち会い\n今宵の舞台は特別公演\n楽園薮谷合戦城がはじまるよ。",
+  "extra_sections": [
+    {
+      "heading": "コース選択",
+      "body": "PLは「悪意コース」と「堕落コース」から選べます。\n\n- 悪意コース：暴力的表現を重視（全年齢対応）\n- 堕落コース：性的表現を重視（このコースのみR-18）\n\n{{small:※KPの許可があれば、周回して両方のコースを遊べます。}}"
+    },
+    {
+      "heading": "推奨PC",
+      "body": "理不尽な目に遭わせたいPC。性別・年齢の指定はありません。"
+    }
+  ],
+  "cautions": "- グロテスクな表現\n- 性的表現\n- 同性愛表現\n- 神話生物の自己解釈",
+  "published": true
+}
