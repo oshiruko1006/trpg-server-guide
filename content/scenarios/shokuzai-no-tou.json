@@ -9,8 +9,8 @@
   "age_rating": "全年齢",
   "setting": "塔（時代不問）",
   "players": "1PL",
-  "duration": "中編",
-  "duration_display": "6〜8時間程度",
+  "duration": "短編",
+  "duration_display": "3〜4時間",
   "preparation_status": "所持・未読",
   "scenario_type": "クローズド",
   "loss_rate": "高",
@@ -21,7 +21,7 @@
     "謎解き有",
     "探索中心"
   ],
-  "overview": "その罪、人で在るが故に。\n\n目覚めると、塔に閉じ込められていた。\n登るも、降りるも、ここではあなたの思いのまま。\n\n{{small:※所要時間はテキストセッションでの目安です。}}\n{{small:※出典：マレウス・モンストロルム他。}}",
+  "overview": "その罪、人で在るが故に。\n\n目覚めると、塔に閉じ込められていた。\n登るも、降りるも、ここではあなたの思いのまま。\n\n{{small:※シナリオ記載のテキストセッション目安は6〜8時間程度です。}}\n{{small:※出典：マレウス・モンストロルム他。}}",
   "extra_sections": [
     {
       "heading": "探索者条件",
