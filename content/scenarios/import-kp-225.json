@@ -1,27 +1,29 @@
 {
   "title": "探索者：Uの証言",
-  "players": "1PL",
-  "published": true,
-  "preparation_status": "準備完了",
-  "kp_experienced": true,
-  "system": "CoC6版",
   "reading": "たんさくしゃゆーのしょうげん",
-  "duration": "短編",
-  "age_rating": "全年齢",
-  "character_policy": "継続限定",
   "trailer_batch": [
     "/assets/images/tansakusha-u-no-shougen-01.webp",
     "/assets/images/tansakusha-u-no-shougen-02.webp",
     "/assets/images/tansakusha-u-no-shougen-03.webp",
     "/assets/images/tansakusha-u-no-shougen-04.webp"
   ],
-  "duration_display": "3時間程度",
+  "system": "CoC6版",
+  "age_rating": "全年齢",
+  "character_policy": "継続限定",
+  "players": "1PL",
   "kpc_allowed": true,
+  "duration": "短編",
+  "duration_display": "3時間程度",
+  "preparation_status": "準備完了",
+  "kp_experienced": true,
   "required_skills": "交渉技能",
   "optional_skills": "心理学、法律",
   "tags": [
     "ミステリー",
-    "謎解き有"
+    "謎解き有",
+    "RP中心",
+    "NPC交流多め",
+    "シリアス"
   ],
   "overview": "取調室を舞台にした推理シナリオ。\n\n{{small:※探索者1人に加え、NPCまたはKPCが登場します。}}",
   "summary": "探索者のもとに、担当している事件の容疑者が捕まったとの連絡が入る。しかし容疑者は一向に容疑を否認しており、支離滅裂な発言で取り調べは難航しているらしい。\n探索者は容疑者からなぜか指名を受け、自ら取り調べを行うことになる。\n\n「やったのは俺じゃない！」\n「よく分からない化け物が殺してまわったんだ！」\n\n席について彼が発した言葉に耳を疑う。こういった怪異に、身に覚えがあるからだ。\nさて、どう事件を解決すべきだろうか。",
@@ -40,5 +42,6 @@
       "label": "BOOTH",
       "url": "https://booth.pm/ja/items/2740489"
     }
-  ]
+  ],
+  "published": true
 }
