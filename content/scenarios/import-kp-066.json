@@ -1,18 +1,27 @@
 {
   "title": "鰯と柊",
-  "players": "2PL",
-  "published": true,
-  "preparation_status": "準備完了",
-  "kp_experienced": true,
-  "system": "CoC6版",
   "reading": "いわしとひいらぎ",
-  "kpc_allowed": true,
-  "duration": "中編",
-  "duration_display": "6～8時間",
+  "system": "CoC6版",
   "age_rating": "全年齢",
   "character_policy": "新規限定",
   "secret_ho": "あり",
   "pvp": "なし",
+  "players": "2PL",
+  "kpc_allowed": true,
+  "duration": "中編",
+  "duration_display": "6～8時間",
+  "preparation_status": "準備完了",
+  "kp_experienced": true,
+  "tags": [
+    "RP中心",
+    "探索中心",
+    "戦闘有",
+    "選択重視",
+    "ダイス勝負有",
+    "NPC交流多め",
+    "うちよそ",
+    "インモラル"
+  ],
   "external_links": [
     {
       "label": "BOOTH",
@@ -22,5 +31,6 @@
       "label": "HO診断",
       "url": "https://kuizy.net/analysis/10400"
     }
-  ]
+  ],
+  "published": true
 }
