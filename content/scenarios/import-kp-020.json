@@ -1,21 +1,29 @@
 {
   "title": "快刀乱魔/快刀乱魔学園",
-  "players": "4PL",
-  "published": true,
-  "preparation_status": "準備完了",
-  "kp_experienced": true,
-  "system": "CoC6版",
   "reading": "かいとうらんま／かいとうらんまがくえん",
-  "duration": "中編",
-  "duration_display": "14～16時間/5～6時間",
+  "system": "CoC6版",
   "age_rating": "全年齢",
   "character_policy": "新規限定",
   "secret_ho": "あり",
   "pvp": "なし",
+  "players": "4PL",
+  "duration": "中編",
+  "duration_display": "14～16時間/5～6時間",
+  "preparation_status": "準備完了",
+  "kp_experienced": true,
+  "tags": [
+    "NPC交流多め",
+    "かっこいい",
+    "熱い",
+    "探索中心",
+    "戦闘有",
+    "スタイリッシュ"
+  ],
   "external_links": [
     {
       "label": "BOOTH",
       "url": "https://booth.pm/ja/items/3065884"
     }
-  ]
+  ],
+  "published": true
 }
