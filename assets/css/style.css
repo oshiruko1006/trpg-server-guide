@@ -603,3 +603,29 @@ body.scenario-inline-image-active{overflow:hidden}
 .scenario-inline-image-body{flex:1;min-height:0;display:flex;justify-content:center;align-items:center;padding:8px 16px 20px;overflow:auto}
 .scenario-inline-image-body img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
 @media(max-width:600px){.scenario-inline-image{max-width:100%}.scenario-inline-image .scenario-inline-image-open{width:100%}.scenario-inline-image img{width:100%;max-height:none}.scenario-inline-image-body{padding:6px 8px 12px}}
+
+/* Keep catalog list rows aligned while details retain the complete text. */
+.scenario-results.view-list .scenario-entry-body {
+  display:grid;
+  grid-template-rows:2.8rem 2.5rem 3.875rem 2.688rem;
+  align-content:start;
+}
+.scenario-results.view-list :is(.scenario-title-row,.muted,.scenario-tags) {
+  min-height:0;
+  overflow:hidden;
+}
+.scenario-results.view-list .scenario-tags {
+  align-content:start;
+}
+.scenario-results.view-list .scenario-excerpt {
+  display:-webkit-box;
+  -webkit-box-orient:vertical;
+  -webkit-line-clamp:2;
+  overflow:hidden;
+  margin:0;
+}
+@media(max-width:650px) {
+  .scenario-results.view-list .scenario-entry-body {
+    grid-template-rows:2.5rem 2.5rem 3.25rem 2.688rem;
+  }
+}
