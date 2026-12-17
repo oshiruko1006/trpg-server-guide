@@ -3,7 +3,7 @@
   "reading": "いこつけいしょう",
   "system": "CoC6版",
   "age_rating": "全年齢",
-  "character_policy": "新規限定",
+  "character_policy": "どちらも可",
   "players": "タイマン",
   "duration": "短編",
   "preparation_status": "準備完了",
@@ -13,7 +13,36 @@
     "シリアス",
     "選択重視",
     "うちよそ",
-    "インモラル"
+    "インモラル",
+    "NTR"
   ],
-  "published": true
+  "published": true,
+  "author": "稀彦",
+  "setting": "現代日本",
+  "duration_display": "4時間",
+  "character_policy_display": "新規推奨",
+  "overview": "遺骨・田舎・NTRを題材にした、KPCとのタイマンシナリオ。第6版対応。第7版へのコンバートは任意です。",
+  "summary": "あなたの夫が死んだ。\nあなたは夫を愛していた、と、思う。\n火葬を終え、家に帰った。\n一息ついたあなたの元へ、一人の人物が訪ねてくる。\n\n「その人に愛されていた者です。遺骨を譲ってはくれませんか」\n\nあなたは夫と同じ墓に入りたい。",
+  "cautions": "- KPCとの過去・関係性が指定されるため、新規探索者を推奨します。\n- KPCと探索者はうちよそ関係になる可能性が高いです。\n- NTRと解釈できる描写が多く含まれます。\n- RPを中心に進行し、探索は少なめです。",
+  "extra_sections": [
+    {
+      "heading": "こんな人におすすめ",
+      "body": "NTR風味のうちよそを楽しみたい方や、RPが好きなKP・PL向け。KPCに誘惑される場面があり、展開によっては探索者からKPCを誘惑することもできます。"
+    }
+  ],
+  "trailers": [
+    "/assets/images/ikotsu-keishou-1.webp",
+    "/assets/images/ikotsu-keishou-2.webp",
+    "/assets/images/ikotsu-keishou-3.webp"
+  ],
+  "external_links": [
+    {
+      "label": "BOOTH（頒布終了）",
+      "url": "https://booth.pm/ja/items/7637204"
+    },
+    {
+      "label": "紹介・サンプル",
+      "url": "https://marehiko-housing.netlify.app/"
+    }
+  ]
 }
