@@ -458,6 +458,11 @@ collections:
     - label: 題目
       name: heading
       widget: string
+    - label: ページ内リンクID
+      name: anchor
+      widget: string
+      required: false
+      hint: 設定すると詳細ページ上部にジャンプリンクが表示されます。英小文字で始め、英小文字・数字・ハイフンを使ってください。
     - label: 本文
       name: body
       widget: vanilla_markdown

@@ -230,7 +230,7 @@ fetch(urls[page]).then(r=>{if(!r.ok)throw Error('load');return r.json();}).then(
       '概要':'OVERVIEW','注意事項':'IMPORTANT NOTES'
     };
     const detailHeading=(heading)=>`<h2 class="scenario-section-heading"><span class="scenario-heading-mark" aria-hidden="true"></span><span class="scenario-heading-copy"><small>${esc(headingEn[heading]||'SCENARIO NOTES')}</small><span>${esc(heading)}</span></span></h2>`;
-    const block = (heading,body) => String(body||'').trim()?`<section class="scenario-detail-block">${detailHeading(heading)}<div class="rich-text">${markdown(body)}</div></section>`:'';
+    const block = (heading,body,anchor='') => String(body||'').trim()?`<section class="scenario-detail-block"${anchor?` id="${esc(anchor)}"`:'' }>${detailHeading(heading)}<div class="rich-text">${markdown(body)}</div></section>`:'';
     const compactInfo=[['システム',s.system],['人数',s.players_display||s.players],['時間',s.duration_display||s.duration],['対象年齢',s.age_rating]].filter(([,v])=>String(v||'').trim());
     const infoBar=`<dl class="scenario-summary-bar">${compactInfo.map(([label,value])=>`<div><dt>${esc(label)}</dt><dd>${esc(value)}</dd></div>`).join('')}</dl>`;
     const aftereffectValue=s.aftereffects==='その他' ? (s.aftereffects_custom||'その他') : (s.aftereffects||'');
@@ -241,8 +241,14 @@ fetch(urls[page]).then(r=>{if(!r.ok)throw Error('load');return r.json();}).then(
     const overview=(facts.length||skills.length)?`<section class="scenario-detail-block">${detailHeading('シナリオ情報')}<dl class="scenario-facts">${facts.map(([k,v])=>`<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}${skills.map(([k,v])=>`<div class="scenario-fact-skills"><dt>${esc(k)}</dt><dd class="rich-text">${markdown(String(v).trim())}</dd></div>`).join('')}</dl></section>`:'';
     const handouts=Array.isArray(s.handouts)?s.handouts:[];
     const hoHtml=handouts.some(h=>h.title||h.body)?`<section class="scenario-detail-block">${detailHeading('ハンドアウト')}<div class="scenario-handouts">${handouts.filter(h=>h.title||h.body).map(h=>`<article class="scenario-ho"><h3>${esc(h.title||'HO')}</h3><div class="rich-text">${markdown(h.body||'')}</div></article>`).join('')}</div></section>`:'';
-    el.innerHTML=`<a href="/scenario/">← SCENARIO一覧へ</a><div class="scenario-detail-head"><div class="scenario-eyebrow-row"><span class="scenario-eyebrow">SCENARIO</span><div class="scenario-detail-status">${statusBadge(s)}${s.kp_experienced===true?'<span class="kp-detail-badge">✓ KP経験有</span>':''}</div></div>${titleWithAuthor(s,'h1')}${infoBar}<div class="scenario-tags">${tagsHtml(scenarioTags(s))}</div></div>${gallery}${externalLinksHtml(s,'scenario-detail-links')}${overview}${block('概要',s.overview)}${block('あらすじ',s.summary)}${hoHtml}${block('注意事項',s.cautions)}${extras.map(x=>block(x.heading||'',x.body)).join('')}`;
+    const sectionAnchor=x=>/^[a-z][a-z0-9-]*$/.test(x.anchor||'') ? x.anchor : '';
+    const jumpSections=extras.filter(x=>sectionAnchor(x)&&String(x.heading||'').trim()&&String(x.body||'').trim());
+    const jumps=jumpSections.length?`<nav class="scenario-detail-links" aria-label="各話一覧">${jumpSections.map(x=>`<a href="#${sectionAnchor(x)}">${esc(x.heading)}</a>`).join('')}</nav>`:'';
+    el.innerHTML=`<a href="/scenario/">← SCENARIO一覧へ</a><div class="scenario-detail-head"><div class="scenario-eyebrow-row"><span class="scenario-eyebrow">SCENARIO</span><div class="scenario-detail-status">${statusBadge(s)}${s.kp_experienced===true?'<span class="kp-detail-badge">✓ KP経験有</span>':''}</div></div>${titleWithAuthor(s,'h1')}${infoBar}<div class="scenario-tags">${tagsHtml(scenarioTags(s))}</div></div>${jumps}${gallery}${externalLinksHtml(s,'scenario-detail-links')}${overview}${block('概要',s.overview)}${block('あらすじ',s.summary)}${hoHtml}${block('注意事項',s.cautions)}${extras.map(x=>block(x.heading||'',x.body,sectionAnchor(x))).join('')}`;
     bindScenarioGallery(el,images,s.title);
+    if(jumpSections.some(x=>location.hash===`#${sectionAnchor(x)}`)){
+      document.getElementById(location.hash.slice(1))?.scrollIntoView();
+    }
   }
   if(page==='scenario'){
     const options=(key)=>[...new Set(d.map(s=>s[key]).filter(Boolean))];
