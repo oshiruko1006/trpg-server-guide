@@ -18,5 +18,23 @@
     "うちよそ",
     "シリアス"
   ],
-  "published": true
+  "published": true,
+  "character_policy_display": "新規男性探索者限定",
+  "duration_display": "3〜4時間",
+  "scenario_type": "クローズド",
+  "loss_rate": "その他",
+  "loss_rate_custom": "ほぼなし",
+  "recommended_skills": "〈目星〉〈アイデア〉",
+  "summary": "君が生まれてから、18年経った。\n君がこの家から一歩も出されずに、18年経った。\n今日は君の18回目の誕生日。\n\nお父さん。\nお父さんだけいる。",
+  "overview": "R-18版。KPがNPCまたはKPCを担当するタイマンシナリオ。所要時間はRPによって大きく変動します。",
+  "cautions": "### PL向け\n- 探索者の感情や考え方を左右する描写や、センシティブな題材が含まれます。\n- 18歳未満はプレイできません。\n\n### KP向け\n- 神話生物や呪文に独自の解釈があります。\n- セッション前にPLの苦手な要素を確認してください。\n- シナリオの本筋を保つ範囲で改変できます。",
+  "trailers": [
+    "/assets/images/itteyo-otousan-r18.webp"
+  ],
+  "external_links": [
+    {
+      "label": "BOOTH",
+      "url": "https://booth.pm/ja/items/5077758"
+    }
+  ]
 }
