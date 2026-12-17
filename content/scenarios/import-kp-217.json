@@ -16,5 +16,28 @@
     "NTR",
     "探索中心"
   ],
-  "published": true
+  "published": true,
+  "trailer_batch": [
+    "/assets/images/aikanko-cover.webp",
+    "/assets/images/aikanko-overview.webp",
+    "/assets/images/aikanko-quote.webp"
+  ],
+  "duration_display": "3〜4時間",
+  "setting": "現代日本（時代改変可）",
+  "scenario_type": "シティ",
+  "recommended_skills": "目星、図書館",
+  "optional_skills": "KPCとの対峙に使う技能",
+  "summary": "「他に好きな人ができたんだ」\n\n――は？そんなん許すわけねえだろ。",
+  "overview": "略称は「愛閑古（あかんこ）」。KPとのタイマンシナリオです。所要時間はRPによって変動します。",
+  "cautions": "R-18。NTR、洗脳、拉致・監禁、性暴力、妊娠に関する描写を含みます。",
+  "extra_sections": [
+    {
+      "heading": "推奨されるPC",
+      "body": "PCは原則として男性。シナリオで指定されている身体設定を満たす女性PCも参加できます。\n\nKPCと恋人関係にあるか、恋愛感情と性的な関心を抱いているPCが推奨されます。KPCに別の好きな人ができても譲る気がなく、強引な行動もためらわない人物を想定しています。"
+    },
+    {
+      "heading": "こんな人におすすめ",
+      "body": "NTRや、執着の強い関係を題材にした成人向けRPを楽しみたい方。"
+    }
+  ]
 }
