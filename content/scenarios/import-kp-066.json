@@ -9,7 +9,7 @@
   "players": "2PL",
   "kpc_allowed": true,
   "duration": "中編",
-  "duration_display": "6～8時間",
+  "duration_display": "6〜8時間",
   "preparation_status": "準備完了",
   "kp_experienced": true,
   "tags": [
@@ -29,8 +29,36 @@
     },
     {
       "label": "HO診断",
-      "url": "https://kuizy.net/analysis/10400"
+      "url": "https://kuizy.net/analysis/10400/2"
     }
   ],
-  "published": true
+  "published": true,
+  "author": "○助",
+  "setting": "現代日本想定（KP裁量で改変可）",
+  "players_display": "2PL固定",
+  "scenario_type": "クローズド",
+  "loss_rate": "その他",
+  "loss_rate_custom": "あり",
+  "recommended_skills": "HOごとに記載",
+  "summary": "あなた達は関東近郊に拠点を構える宗教団体「拝掌教（ハイタキョウ）」の教祖と信者だ。\nある日教団内部にて殺人事件が起きた。\n悲鳴を聞きつけ駆けつけたあなた達が目撃したのは、自らの血だまりに沈む幸福な信者の姿だった。\n\n「ああ、私は、幸せでした。」",
+  "handouts": [
+    {
+      "title": "HO鰯",
+      "body": "あなたは「拝掌教」の教祖だ。"
+    },
+    {
+      "title": "HO柊",
+      "body": "あなたは「拝掌教」の信者だ。"
+    }
+  ],
+  "extra_sections": [
+    {
+      "heading": "HO表記について",
+      "body": "シナリオ本編では、HO鰯をHO1、HO柊をHO2と表記します。"
+    },
+    {
+      "heading": "探索者の年齢",
+      "body": "21〜35歳程度を想定しています。それ以上の場合はKPにご相談ください。必要に応じてKPがNPCの年齢を調整します。"
+    }
+  ]
 }
