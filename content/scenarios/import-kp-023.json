@@ -58,5 +58,11 @@
       "heading": "魔女集会について",
       "body": "探索者が魔女として生きてきて感じたことや思ったことを、自由に話す場です。話したいことをある程度考えておくと進行がスムーズです。発言は任意で、「話すことはない」と締めくくっても構いません。"
     }
+  ],
+  "trailer_batch": [
+    "/assets/images/akumu-majo-cover.webp",
+    "/assets/images/akumu-majo-ho.webp",
+    "/assets/images/akumu-majo-magic.webp",
+    "/assets/images/akumu-majo-message.webp"
   ]
 }
