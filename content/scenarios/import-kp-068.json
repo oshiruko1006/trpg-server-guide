@@ -9,7 +9,7 @@
   "players": "2PL",
   "kpc_allowed": true,
   "duration": "短編",
-  "duration_display": "5～7時間",
+  "duration_display": "5〜7時間",
   "preparation_status": "準備完了",
   "kp_experienced": true,
   "tags": [
@@ -20,5 +20,39 @@
     "うちよそ",
     "RP中心"
   ],
-  "published": true
+  "published": true,
+  "author": "臓器売買",
+  "trailer_batch": [
+    "/assets/images/aiwanabee-cover.webp",
+    "/assets/images/aiwanabee-ho.webp",
+    "/assets/images/aiwanabee-overview.webp",
+    "/assets/images/aiwanabee-quote.webp"
+  ],
+  "players_display": "2PL（タイマン改変可）",
+  "setting": "現代日本",
+  "scenario_type": "クローズド",
+  "loss_rate": "低〜中",
+  "overview": "新規探索者限定、秘匿HOあり。2PL推奨で、タイマンへの改変も可能です。所要時間はRPによって変動します。",
+  "summary": "――迸る血潮よりも熱く、不可逆の濁流のさなか。\n\nあなたたちは街の小さなお菓子屋さんを営んでいる。\n今日もバターとはちみつの良い香りを漂わせて、お店に可愛らしい商品たちを並べるのだ。\n店仕舞いをしようとしたとき、店の扉が開かないことに気がつく。\n裏口も、外に繋がる扉は全て、開かなくなっていた。\n\nあなたたち二人はなんと、お店の中に閉じこめられてしまったのだ！",
+  "handouts": [
+    {
+      "title": "HO1：オーナーシェフ",
+      "body": "最近人気の美味しいお菓子を作ってるシェフ。\n街の隅に小さくて可愛らしいお店を営んでるとか。\nお客さんの笑顔を見ることが大好き。"
+    },
+    {
+      "title": "HO2：バイト",
+      "body": "最近雇われたバイト。\nお菓子が大好き食いしん坊さん。\n基本的に味見の仕事を積極的にしている。\n現在研修中。"
+    }
+  ],
+  "cautions": "神話的事象への独自解釈を含みます。予想外のHOや展開、RPや探索者の掘り下げが好きなPL向けです。KP難易度は高く、アドリブや応用に慣れている方向けです。\n\n展開次第でR-18表現やPvPが発生する可能性があり、想定外の展開も起こりやすいシナリオです。オーナーシェフ役には、信頼できる親しい相手をバイト役に選ぶことをおすすめします。\n\n### KP・PL共通の禁止事項\n- 通過終了までは、同じHOを受け取った相手であっても、KP以外に秘匿HOの内容を話さないでください。\n- 現行・未通過の方は、ワンクッションがある場合も、秘匿HOの内容に触れる投稿の閲覧はお控えください。\n- 秘匿HOの内容の他言・共有・公開は禁止です。それ以外のセッション内容は、通常の利用規約に沿ってお話しいただけます。",
+  "external_links": [
+    {
+      "label": "BOOTH",
+      "url": "https://booth.pm/ja/items/2862362"
+    },
+    {
+      "label": "HO診断",
+      "url": "https://kuizy.net/analysis/4800/1"
+    }
+  ]
 }
