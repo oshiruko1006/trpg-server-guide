@@ -18,5 +18,29 @@
     "うちよそ",
     "インモラル"
   ],
-  "published": true
+  "published": true,
+  "author": "巳田巴",
+  "setting": "現代",
+  "duration_display": "3〜4時間",
+  "scenario_type": "クローズド",
+  "loss_rate": "低",
+  "loss_rate_note": "ロストの可能性あり",
+  "character_policy_display": "継続・うちよそ推奨",
+  "recommended_skills": "〈目星〉があると安心。",
+  "optional_skills": "医学系技能があると進行が少しスムーズ。〈図書館〉〈聞き耳〉にも使用機会あり。",
+  "overview": "KPCとのタイマン。執着、庇護欲、好意など、互いに何らかの感情があるふたりを推奨。初対面や互いに特別な感情のない組み合わせは非推奨。",
+  "summary": "導入で、ハンマーを持ったKPCに窓ガラスを割られる。",
+  "cautions": "- R-18。暴力・性的な描写が含まれます。\n- 過酷な展開に抗える強い意志を持つPCを推奨します。\n- 神話的事象に独自の解釈が含まれます。\n- 苦手な要素はセッション前にKPと確認してください。",
+  "trailers": [
+    "/assets/images/iiko-ni-shiteruka-1.webp",
+    "/assets/images/iiko-ni-shiteruka-2.webp",
+    "/assets/images/iiko-ni-shiteruka-3.webp",
+    "/assets/images/iiko-ni-shiteruka-4.webp"
+  ],
+  "external_links": [
+    {
+      "label": "BOOTH",
+      "url": "https://rutsuboya10moe.booth.pm/items/4930191"
+    }
+  ]
 }
