@@ -13,7 +13,7 @@
   "secret_ho": "あり",
   "pvp": "可能性あり",
   "players": "2PL",
-  "players_display": "2PL+KPC",
+  "players_display": "2PLorタイマン",
   "kpc_allowed": true,
   "duration": "短編",
   "duration_display": "4～5時間",
