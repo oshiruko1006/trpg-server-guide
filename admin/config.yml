@@ -295,6 +295,11 @@ collections:
     widget: string
     required: false
     hint: 例：約6〜8時間（ボイセ想定）。未入力時は短編・中編などを表示します
+  - label: 想定日数
+    name: estimated_days
+    widget: string
+    required: false
+    hint: 例：夜2日＋予備1日。入力した場合にシナリオ詳細に表示します。
   - label: 準備状況
     name: preparation_status
     widget: select
