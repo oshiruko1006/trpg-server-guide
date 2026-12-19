@@ -235,7 +235,7 @@ fetch(urls[page]).then(r=>{if(!r.ok)throw Error('load');return r.json();}).then(
     const infoBar=`<dl class="scenario-summary-bar">${compactInfo.map(([label,value])=>`<div><dt>${esc(label)}</dt><dd>${esc(value)}</dd></div>`).join('')}</dl>`;
     const aftereffectValue=s.aftereffects==='その他' ? (s.aftereffects_custom||'その他') : (s.aftereffects||'');
     const aftereffectDisplay=aftereffectValue ? aftereffectValue+(s.aftereffects_note ? `（${s.aftereffects_note}）` : '') : '';
-    const entries=[['舞台',s.setting],['シナリオ形式',[s.scenario_type,s.scenario_type_note].filter(Boolean).join('：')],['ロスト率',[displayLoss(s),s.loss_rate_note].filter(Boolean).join('（')+(s.loss_rate_note?'）':'')],['後遺症',aftereffectDisplay],['新規・継続',s.character_policy_display||s.character_policy],['秘匿HO',s.secret_ho],['PvP',s.pvp]];
+    const entries=[['舞台',s.setting],['シナリオ形式',[s.scenario_type,s.scenario_type_note].filter(Boolean).join('：')],['ロスト率',[displayLoss(s),s.loss_rate_note].filter(Boolean).join('（')+(s.loss_rate_note?'）':'')],['後遺症',aftereffectDisplay],['新規・継続',s.character_policy_display||s.character_policy],['想定日数',s.estimated_days],['秘匿HO',s.secret_ho],['PvP',s.pvp]];
     const skills=[['必須技能',s.required_skills],['推奨技能',s.recommended_skills],['準推奨技能',s.optional_skills]].filter(([,v])=>String(v||'').trim());
     const facts=entries.filter(([,v])=>String(v||'').trim());
     const overview=(facts.length||skills.length)?`<section class="scenario-detail-block">${detailHeading('シナリオ情報')}<dl class="scenario-facts">${facts.map(([k,v])=>`<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}${skills.map(([k,v])=>`<div class="scenario-fact-skills"><dt>${esc(k)}</dt><dd class="rich-text">${markdown(String(v).trim())}</dd></div>`).join('')}</dl></section>`:'';
