@@ -618,8 +618,27 @@ body.scenario-inline-image-active{overflow:hidden}
 .scenario-tags .tag.tag-kpc{background:var(--theme-bg-f2e9d8,#f2e9d8);color:var(--theme-fg-6b543c,#6b543c);border-color:currentColor}
 
 @media (max-width: 650px) {
+  .scenario-results.view-list {
+    grid-auto-rows: 174px;
+  }
+  .scenario-results.view-list .scenario-entry {
+    box-sizing: border-box;
+    margin: 0 !important;
+    padding: 11px !important;
+  }
   .scenario-results.view-list .scenario-cover-wrap {
     align-self: flex-start;
     height: 150px;
+  }
+  .scenario-results.view-list .scenario-entry-link {
+    overflow: auto;
+  }
+  .scenario-results.view-list .scenario-tags {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+  }
+  .scenario-results.view-list .scenario-tags .tag {
+    flex-shrink: 0;
+    white-space: nowrap;
   }
 }
