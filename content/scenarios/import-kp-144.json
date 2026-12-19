@@ -1,7 +1,6 @@
 {
   "title": "スペクト・ラム",
   "players": "2PL",
-  "players_display": "2PLorタイマン",
   "published": true,
   "preparation_status": "準備完了",
   "kp_experienced": true,
@@ -9,5 +8,6 @@
   "reading": "すぺくとらむ",
   "duration": "短編",
   "age_rating": "全年齢",
-  "character_policy": "どちらも可"
+  "character_policy": "どちらも可",
+  "kpc_allowed": true
 }
