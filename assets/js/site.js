@@ -201,11 +201,11 @@ fetch(urls[page]).then(r=>{if(!r.ok)throw Error('load');return r.json();}).then(
   if(page==='character'){
     const systems = d.systems || [];
     const common = Array.isArray(d.common_sections) ? d.common_sections : [];
-    const commonHtml = common.length ? `<div class="rule-list" role="region" aria-label="共通事項">${common.map(section=>sectionCard({...section,always_open:true})).join('')}</div>` : '';
+    const tabs = [{name:'共通',sections:common.map(section=>({...section,always_open:true}))},...systems];
     const systemTabLabel = name => ({'CoC6':'CoC6版','CoC7':'CoC7版'}[String(name || '').trim()] || String(name || ''));
-    el.innerHTML = `<h1>${esc(d.title)}</h1>${commonHtml}<div class="switcher" role="group" aria-label="システム切り替え">${systems.map((s,i)=>`<button type="button" class="system-tab" data-index="${i}" aria-pressed="${i===0}">${esc(systemTabLabel(s.name))}</button>`).join('')}</div><div id="system-content"></div>`;
+    el.innerHTML = `<h1>${esc(d.title)}</h1><div class="switcher" role="group" aria-label="CS作成ルール切り替え">${tabs.map((s,i)=>`<button type="button" class="system-tab" data-index="${i}" aria-pressed="${i===0}">${esc(systemTabLabel(s.name))}</button>`).join('')}</div><div id="system-content"></div>`;
     const display = i => {
-      const s=systems[i];if(!s)return;
+      const s=tabs[i];if(!s)return;
       const sections=s.sections || (s.rules?[{heading:'基本ルール',body:s.rules}]:[]);
       document.getElementById('system-content').innerHTML = `<div class="rule-list">${sections.map(sectionCard).join('')}</div>`;
       document.querySelectorAll('.system-tab').forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
