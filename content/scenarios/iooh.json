@@ -52,5 +52,6 @@
     }
   ],
   "preparation_status": "所持・未読",
-  "published": true
+  "published": true,
+  "estimated_days": "夜2日"
 }
