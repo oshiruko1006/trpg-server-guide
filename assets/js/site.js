@@ -104,7 +104,7 @@ document.addEventListener('click', event => {
   card.classList.toggle('is-open',open);
 });
 const tagAliases = {'グロ':'グロゴア','戦闘あり':'戦闘有','謎解き':'謎解き有','PvP可能':'PvP'};
-// 表示順：探索者条件 → HO・PvP → 形式 → ロスト率 → 手動タグ。
+// 表示順：KPC可 → 探索者条件 → HO・PvP → 形式 → ロスト率 → 手動タグ。
 const lossTagMap = {'低':['低ロス'],'低〜中':['低ロス','中ロス'],'中':['中ロス'],'中〜高':['中ロス','高ロス'],'高':['高ロス']};
 const derivedTags = s => [
   ...(s.character_policy==='新規限定' ? ['新規限定'] : ['継続限定','どちらも可'].includes(s.character_policy) ? ['継続可'] : []),
@@ -115,8 +115,8 @@ const derivedTags = s => [
   ...(lossTagMap[s.loss_rate] || [])
 ];
 const tagOrder = [
-  ['新規限定','継続可'],
   ['KPC可'],
+  ['新規限定','継続可'],
   ['秘匿','秘匿HO','公開HO','HOなし','PvP','PvP有'],
   ['クローズド','シティ','半クローズド'],
   ['低ロス','中ロス','高ロス']
@@ -138,7 +138,10 @@ const allTags = s => {
   const priority=tagOrder.flat();
   return [...priority.filter(t=>unique.includes(t)),...unique.filter(t=>!priority.includes(t))];
 };
-const tagsHtml = tags => (Array.isArray(tags)?tags:[]).map(t=>`<span class="tag">${esc(typeof t==='string'?t:t?.tag)}</span>`).join(' ');
+const tagsHtml = tags => (Array.isArray(tags)?tags:[]).map(t=>{
+  const label=typeof t==='string'?t:t?.tag;
+  return `<span class="tag${label==='KPC可'?' tag-kpc':''}">${esc(label)}</span>`;
+}).join(' ');
 const info = s => [s.system,s.players_display||s.players,s.duration_display||s.duration,s.age_rating].filter(Boolean).map(esc).join(' ・ ');
 const lossMatches = (s, selected) => { if(!selected)return true; const value=s.loss_rate||({'低ロス':'低','中ロス':'中','高ロス':'高'}[allTags(s).find(t=>['低ロス','中ロス','高ロス'].includes(t))]||''); return value===selected || (value==='低〜中'&&['低','中'].includes(selected)) || (value==='中〜高'&&['中','高'].includes(selected)); };
 const displayLoss = s => s.loss_rate==='その他' ? (s.loss_rate_custom||'その他') : (s.loss_rate||'');

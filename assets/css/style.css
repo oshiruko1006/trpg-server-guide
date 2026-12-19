@@ -614,3 +614,5 @@ body.scenario-inline-image-active{overflow:hidden}
   -webkit-line-clamp:2;
   overflow:hidden;
 }
+
+.scenario-tags .tag.tag-kpc{background:var(--theme-bg-f2e9d8,#f2e9d8);color:var(--theme-fg-6b543c,#6b543c);border-color:currentColor}
