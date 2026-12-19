@@ -622,6 +622,7 @@ body.scenario-inline-image-active{overflow:hidden}
     grid-auto-rows: auto;
   }
   .scenario-results.view-list .scenario-cover-wrap {
-    max-height: 150px;
+    align-self: flex-start;
+    height: 150px;
   }
 }
