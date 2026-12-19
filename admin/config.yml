@@ -55,6 +55,22 @@ collections:
       name: intro
       widget: text
       required: false
+    - label: 共通事項（常に表示）
+      name: common_sections
+      widget: list
+      required: false
+      summary: '{{fields.heading}}'
+      fields:
+      - label: 題目
+        name: heading
+        widget: string
+      - label: 英語見出し
+        name: heading_en
+        widget: string
+        required: false
+      - label: 本文
+        name: body
+        widget: vanilla_markdown
     - label: システム別ルール
       name: systems
       widget: list
