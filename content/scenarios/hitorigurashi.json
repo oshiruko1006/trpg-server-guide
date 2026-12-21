@@ -1,0 +1,35 @@
+{
+  "title": "独り暮らし",
+  "reading": "ひとりぐらし",
+  "author": "おしるこ",
+  "system": "CoC6版",
+  "age_rating": "全年齢",
+  "setting": "現代日本",
+  "players": "1PL",
+  "duration": "短編",
+  "duration_display": "2～3時間",
+  "character_policy": "どちらも可",
+  "loss_rate": "その他",
+  "loss_rate_custom": "？？？",
+  "recommended_skills": "目星、聞き耳",
+  "summary": "あなたは、一人で暮らしている。",
+  "overview": "日常侵食／精神的ホラー／RP重視／ノベルゲーム風\n\n**頻出判定**　アイデア\n**探索者条件**　賃貸集合住宅の1Kで一人暮らしをしていること。",
+  "cautions": "- 本シナリオは、探索者の日常生活を中心に進行するソロシナリオです。\n- セッション開始前に、探索者の生活習慣に関するアンケートに回答していただきます。\n- 神話生物に関する独自解釈および創作設定が含まれます。\n- シナリオ固有の特殊な後遺症・ロスト処理が存在します。\n- PL・PCの意思によって、任意のタイミングで探索を打ち切り、シナリオを終了することができます。\n\nすべての情報を得ること、真相を解明することは、必ずしもクリア条件ではありません。",
+  "extra_sections": [
+    {
+      "heading": "卓報告について",
+      "body": "卓報告におけるエンド番号・エンド名・生還／ロストの記載は可能です。ただし、エンド分岐条件やエンド名の意味、特殊な生還・ロスト処理に関する言及はネタバレに該当します。\n\n複数のエンド名を並べて公開することはお控えください。"
+    }
+  ],
+  "tags": [
+    "日常",
+    "サイコホラー",
+    "RP中心"
+  ],
+  "trailers": [
+    "/assets/images/hitorigurashi-trailer-1.webp",
+    "/assets/images/hitorigurashi-trailer-2.webp",
+    "/assets/images/hitorigurashi-trailer-3.webp"
+  ],
+  "published": true
+}
