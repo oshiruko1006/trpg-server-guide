@@ -396,6 +396,10 @@ collections:
     name: optional_skills
     widget: vanilla_markdown
     required: false
+  - label: 非推奨技能
+    name: discouraged_skills
+    widget: vanilla_markdown
+    required: false
   - label: タグ
     name: tags
     widget: vanilla_tags
