@@ -1,0 +1,43 @@
+{
+  "title": "2(ha)nd",
+  "reading": "せかんどはんど",
+  "author": "臓器売買",
+  "system": "CoC6版",
+  "age_rating": "R-18",
+  "players": "タイマン",
+  "character_policy": "新規限定",
+  "preparation_status": "所持・未読",
+  "loss_rate": "中",
+  "loss_rate_note": "PCは選択次第。KPCは選択により低〜高",
+  "aftereffects": "その他",
+  "aftereffects_custom": "中（PC・KPCともに）",
+  "summary": "あなたたちは親子だ。親の愛情を疑わずに育ったあなたは、あるとき、自分が受けてきたものが虐待と洗脳だったと気づく。",
+  "overview": "子どもをPC、父親または母親をKPCとして遊ぶ、新規探索者限定のタイマンシナリオ。",
+  "cautions": "R-18／R-18G。親子間の虐待と洗脳を扱います。",
+  "handouts": [
+    {
+      "title": "PC　ひとり息子あるいは娘",
+      "body": "任意の能力値ひとつを18にし、その能力値に関連する任意の技能ひとつを90に設定します。"
+    },
+    {
+      "title": "KPC　父親あるいは母親",
+      "body": "PCをひとりで育ててきた親です。"
+    }
+  ],
+  "tags": [
+    "シリアス",
+    "インモラル"
+  ],
+  "external_links": [
+    {
+      "label": "BOOTH",
+      "url": "https://organtrade.booth.pm/items/6415306"
+    }
+  ],
+  "trailers": [
+    "/assets/images/second-hand-trailer-1.webp",
+    "/assets/images/second-hand-trailer-2.webp",
+    "/assets/images/second-hand-trailer-3.webp"
+  ],
+  "published": true
+}
